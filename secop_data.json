@@ -1,55 +1,13 @@
 {
-  "generado": "2026-12-02",
-  "total": 76,
+  "generado": "2026-12-04",
+  "total": 63,
   "procesos": [
-    {
-      "numero_proceso": "SU-02-IN-010-2026",
-      "entidad": "DEPARTAMENTO DEL ARAUCA",
-      "objeto": "FORTALECIMIENTO INSTITUCIONAL DE LA SECCIONAL ARAUCA DE LA FISCALÍA GENERAL DE LA NACIÓN MEDIANTE LA ADQUISICIÓN DE EQUIPOS TECNOLÓGICOS ESPECIALIZADOS",
-      "valor": 664853000.0,
-      "fecha_limite": "2026-12-02",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11288980",
-      "region": "Arauca",
-      "categoria": "Entidades Regionales",
-      "estado": "Abierto",
-      "modalidad": "Selección abreviada subasta inversa",
-      "etapa": "Presentación de oferta (estado: Publicado)",
-      "id_secop": "CO1.REQ.11437174"
-    },
-    {
-      "numero_proceso": "LS-03-FU-009-2026",
-      "entidad": "DEPARTAMENTO DEL ARAUCA",
-      "objeto": "ADQUISICIÓN DE PÓLIZAS DE SEGURO DESTINADAS A PROTEGER LAS PERSONAS, LOS BIENES E INTERESES PATRIMONIALES DEL DEPARTAMENTO DE ARAUCA.",
-      "valor": 427738093.0,
-      "fecha_limite": "2026-12-02",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11288830",
-      "region": "Arauca",
-      "categoria": "Entidades Regionales",
-      "estado": "Abierto",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "etapa": "Manifestación de interés (Menor Cuantía) (estado: Evaluación)",
-      "id_secop": "CO1.REQ.11436661"
-    },
-    {
-      "numero_proceso": "MPR-SASI-006-2026",
-      "entidad": "MUNICIPIO DE PUERTO RONDON",
-      "objeto": "ADQUISICIÓN Y/O DOTACIÓN DE BIENES Y/O EQUIPOS PARA EL FORTALECIMIENTO INSTITUCIONAL DE INTENDENCIA DEL BATALLÓN DE INFANTERÍA MEDIANA NO. 59 «GENERAL FERNANDO TAPIAS STAHELIN». No definido",
-      "valor": 373900000.0,
-      "fecha_limite": "2026-12-03",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11294991",
-      "region": "Arauca",
-      "categoria": "Entidades Regionales",
-      "estado": "Abierto",
-      "modalidad": "Selección abreviada subasta inversa",
-      "etapa": "Fase de ofertas (estado: Publicado)",
-      "id_secop": "CO1.REQ.11443045"
-    },
     {
       "numero_proceso": "HSVA-LI-RE-002-2026",
       "entidad": "HOSPITAL SAN VICENTE DE ARAUCA ESE",
       "objeto": "DOTACIÓN DE EQUIPOS BIOMÉDICOS PARA NUEVA TORRE. DOTACIÓN DE EQUIPOS BIOMÉDICOS PARA LOS SERVICIOS DE CIRUGIA, INTERNACION, SALA DE PARTOS Y CENTRAL DE ESTERILIZACION DE LA NUEVA TORRE DEL HOSPITAL SAN VICENTE DE ARAUCA, MUNICIPIO DE ARAUCA, DEPARTAMENTO DE ARAUCA",
       "valor": 15050440272.0,
-      "fecha_limite": "2026-12-04",
+      "fecha_limite": "2026-12-07",
       "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11217561",
       "region": "Arauca",
       "categoria": "Entidades Regionales",
@@ -69,7 +27,7 @@
       "categoria": "Entidades Regionales",
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
+      "etapa": "Presentación de observaciones (estado: Evaluación)",
       "id_secop": "CO1.REQ.11380966"
     },
     {
@@ -92,13 +50,13 @@
       "objeto": "INCORPORACIÓN DE LA ESTRATEGIA DE PROMOCIÓN Y POSICIONAMIENTO DE TAME COMO DESTINO HISTÓRICO, NATURAL Y TRADICIÓN LLANERA SOSTENIBLE; TAME",
       "valor": 4750000000.0,
       "fecha_limite": "2026-12-10",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11217330",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11304673",
       "region": "Arauca",
       "categoria": "Entidades Regionales",
       "estado": "Abierto",
       "modalidad": "Licitación pública",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11363672"
+      "etapa": "Presentación de oferta (estado: Publicado)",
+      "id_secop": "CO1.REQ.11452654"
     },
     {
       "numero_proceso": "LO-06-IN-006-2026",
@@ -143,102 +101,18 @@
       "id_secop": "CO1.REQ.11432767"
     },
     {
-      "numero_proceso": "MA-LP-SI-005-2026",
-      "entidad": "ALCALDIA DEL MUNICIPIO DE AGUAZUL",
-      "objeto": "CONSTRUCCIÓN DE LA FASE III DEL REFORZAMIENTO ESTRUCTURAL DEL BLOQUE NO. 16 DE APARTAMENTOS DE LA CIUDADELA LA ESPERANZA, EN EL MUNICIPIO DE AGUAZUL, DEPARTAMENTO DE CASANARE",
-      "valor": 1149843464.0,
-      "fecha_limite": "2026-12-02",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11223737",
-      "region": "Casanare",
-      "categoria": "Entidades Regionales",
-      "estado": "Abierto",
-      "modalidad": "Licitación pública Obra Publica",
-      "etapa": "Fase de ofertas (estado: Publicado)",
-      "id_secop": "CO1.REQ.11370323"
-    },
-    {
-      "numero_proceso": "26001577 H4 DE 2026",
-      "entidad": "AEROCIVIL",
-      "objeto": "63600C2196 REALIZAR LAS ACTIVIDADES DE ROCERÍA, LIMPIEZA DEL CERRAMIENTO PERIMETRAL Y LIMPIEZA DE LOS CANALES Y SISTEMAS DE DRENAJE DE AGUAS LLUVIAS DEL LADO AIRE DEL AEROPUERTO\nALCARAVAN DE LA CIUDAD DE YOPAL",
-      "valor": 174996837.0,
-      "fecha_limite": "2026-12-02",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11273819",
-      "region": "Casanare",
-      "categoria": "Aeronáutica Civil",
-      "estado": "Abierto",
-      "modalidad": "Mínima cuantía",
-      "etapa": "Presentación de oferta (estado: Publicado)",
-      "id_secop": "CO1.REQ.11419948"
-    },
-    {
-      "numero_proceso": "282-SASI-CENACYOPAL-2026",
-      "entidad": "CENAC YOPAL",
-      "objeto": "SUMINISTRO DE MEDICAMENTOS Y MATERIALES DE SOSTENIMIENTO DE CANINOS Y EQUINOS COMO VIGENCIAS FUTURAS 2027 PARA LAS UNIDADES CENTRALIZADAS ADMINISTRATIVAMENTE POR LA CENAC YOPAL",
-      "valor": 1288465326.0,
-      "fecha_limite": "2026-12-02",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11288481",
-      "region": "Casanare",
-      "categoria": "Entidades Regionales",
-      "estado": "Abierto",
-      "modalidad": "Selección abreviada subasta inversa",
-      "etapa": "Presentación de oferta (estado: Publicado)",
-      "id_secop": "CO1.REQ.11431723"
-    },
-    {
-      "numero_proceso": "CAS-OAJ-CMA-0008-2026",
-      "entidad": "GOBERNACION DEL CASANARE",
-      "objeto": "INTERVENTORÍA TÉCNICA, JURÍDICA, ADMINISTRATIVA, AMBIENTAL, CONTABLE Y FINANCIERA AL PROYECTO:  FORTALECIMIENTO A LOS SISTEMAS DE GANADERÍA DOBLE PROPÓSITO SOSTENIBLES DE PEQUEÑOS Y MEDIANOS PRODUCTORES GANADEROS DEL DEPARTAMENTO DE CASANARE",
-      "valor": 960206191.0,
-      "fecha_limite": "2026-12-03",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295051",
-      "region": "Casanare",
-      "categoria": "Entidades Regionales",
-      "estado": "Abierto",
-      "modalidad": "Concurso de méritos abierto",
-      "etapa": "Presentación de oferta (estado: Publicado)",
-      "id_secop": "CO1.REQ.11442791"
-    },
-    {
-      "numero_proceso": "MM-CAS-SAMC-027-2026",
-      "entidad": "ALCALDIA MUNICIPIO DE MANI 1",
-      "objeto": "CONSTRUCCIÓN DE CERRAMIENTO PERIMETRAL DEL CEMENTERIO DE LA VEREDA SANTAELENA DEL CUSIVA EN EL MUNICIPIO DE MANI, DEPARTAMENTO DE CASANARE",
-      "valor": 489935285.0,
-      "fecha_limite": "2026-12-03",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11288185",
-      "region": "Casanare",
-      "categoria": "Entidades Regionales",
-      "estado": "Abierto",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "etapa": "Manifestación de interés (Menor Cuantía) (estado: Publicado)",
-      "id_secop": "CO1.REQ.11436597"
-    },
-    {
       "numero_proceso": "CAS-SS-SAS-004-2026",
       "entidad": "GOBERNACION DEL CASANARE",
       "objeto": "ADQUISICIÓN DE EQUIPOS DE LABORATORIO AUTOMATIZADOS, ESPECIALIZADOS Y DE CONTROL METROLÓGICO Y DE BIOSEGURIDAD PARA EL FORTALECIMIENTO DE LA CAPACIDAD TÉCNICA, ANALÍTICA Y OPERATIVA DEL LABORATORIO DE SALUD PÚBLICA DE CASANARE EN LAS ÁREAS DE MICROBIOLOGÍA, VIGILANCIA DE LAS INFECCIONES ASOCIADAS A LA ATENCIÓN EN SALUD (IAAS) Y RESISTENCIA ANTIMICROBIANA, INMUNOSEROLOGÍA Y CADENA DE FRÍO, EN CUMPLIMIENTO DE LOS LINEAMIENTOS DE VIGILANCIA EN SALUD PÚBLICA, CALIDAD Y BIOSEGURIDAD DE LA RED NACIONA",
       "valor": 929203379.0,
       "fecha_limite": "2026-12-04",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11253182",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11304273",
       "region": "Casanare",
       "categoria": "Entidades Regionales",
       "estado": "Abierto",
       "modalidad": "Selección abreviada subasta inversa",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11398433"
-    },
-    {
-      "numero_proceso": "LPMT-SI-006-2026",
-      "entidad": "MUNICIPIO DE TAURAMENA",
-      "objeto": "MEJORAMIENTO DE LA INFRAESTRUCTURA FISICA DEL POLIDEPORTIVO, CANCHA ALTERNA E ILUMINACION DEL INSTITUTO PARA EL DEPORTE Y LA RECREACIÓN DE TAURAMENA",
-      "valor": 994871651.0,
-      "fecha_limite": "2026-12-04",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11202982",
-      "region": "Casanare",
-      "categoria": "Entidades Regionales",
-      "estado": "Abierto",
-      "modalidad": "Licitación pública Obra Publica",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11349354"
+      "etapa": "Presentación de oferta (estado: Publicado)",
+      "id_secop": "CO1.REQ.11452502"
     },
     {
       "numero_proceso": "MM-SAMC-SINF-032-2026",
@@ -246,13 +120,13 @@
       "objeto": "SUMINISTRO E INSTALACIÓN DE LA SEÑALIZACIÓN Y DISPOSITIVOS DE \nREGULACIÓN DEL TRÁNSITO COMO FORTALECIMIENTO DE LA SEGURIDAD VIAL DE LAS  VÍAS URBANAS EN EL MUNICIPIO DE MONTERREY, DEPARTAMENTO DE CASANARE.",
       "valor": 489994496.0,
       "fecha_limite": "2026-12-04",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11290407",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11314998",
       "region": "Casanare",
       "categoria": "Entidades Regionales",
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
-      "etapa": "Manifestación de interés (Menor Cuantía) (estado: Publicado)",
-      "id_secop": "CO1.REQ.11437754"
+      "etapa": "Presentación de oferta (estado: Publicado)",
+      "id_secop": "CO1.REQ.11463124"
     },
     {
       "numero_proceso": "CAS-OAJ-SAM-0020-2026",
@@ -260,13 +134,13 @@
       "objeto": "IMPLEMENTAR ESTRATEGIAS DE FORMACIÓN Y FORTALECIMIENTO DE UNIDADES PRODUCTIVAS, ORIENTADAS AL DESARROLLO DE CAPACIDADES, HABILIDADES Y COMPETENCIAS PARA EL EMPRENDIMIENTO, LA SOSTENIBILIDAD PRODUCTIVA, LA SEGURIDAD ALIMENTARIA Y LA GENERACIÓN DE OPORTUNIDADES ECONÓMICAS DIRIGIDAS A MUJERES, JÓVENES, HOGARES DE PERSONAS CON DISCAPACIDAD Y POBLACIÓN VULNERABLE DEL DEPARTAMENTO DE CASANARE.",
       "valor": 634504059.0,
       "fecha_limite": "2026-12-07",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11247020",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312190",
       "region": "Casanare",
       "categoria": "Entidades Regionales",
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11375364"
+      "etapa": "Manifestación de interés (Menor Cuantía) (estado: Publicado)",
+      "id_secop": "CO1.REQ.11459837"
     },
     {
       "numero_proceso": "PZA-LP-006-2026",
@@ -283,18 +157,32 @@
       "id_secop": "CO1.REQ.11426950"
     },
     {
+      "numero_proceso": "LPMT-SI-006-2026",
+      "entidad": "MUNICIPIO DE TAURAMENA",
+      "objeto": "MEJORAMIENTO DE LA INFRAESTRUCTURA FISICA DEL POLIDEPORTIVO, CANCHA ALTERNA E ILUMINACION DEL INSTITUTO PARA EL DEPORTE Y LA RECREACIÓN DE TAURAMENA",
+      "valor": 994871651.0,
+      "fecha_limite": "2026-12-10",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11304248",
+      "region": "Casanare",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación pública Obra Publica",
+      "etapa": "Fase de Selección (Presentación de ofertas) (estado: Publicado)",
+      "id_secop": "CO1.REQ.11452228"
+    },
+    {
       "numero_proceso": "EPHACSAESP-LP-001-2026",
       "entidad": "EMPRESAS PUBLICAS DE HATO COROZAL, ACUEDUCTO, ALCANTARILLADO, GAS Y ASEO S.A E.S.P",
       "objeto": "CONSTRUCCIÓN DE UNIDADES SANITARIAS DISPERSAS EN EL MUNICIPIO DE HATO COROZAL, DEPARTAMENTO DE CASANARE, EN EL MARCO DEL CONVENIO INTERADMINISTRATIVO No. 110.10.01.0274 DE 2026, CELEBRADO ENTRE EL MUNICIPIO DE HATO COROZAL Y EMPRESAS PÚBLICAS DE HATO COROZAL - EPHAC S.A. E.S.P.",
       "valor": 1365369470.0,
       "fecha_limite": "2026-12-10",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11223533",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310468",
       "region": "Casanare",
       "categoria": "Entidades Regionales",
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11366017"
+      "etapa": "Fase de Selección (Presentación de ofertas) (estado: Publicado)",
+      "id_secop": "CO1.REQ.11458226"
     },
     {
       "numero_proceso": "SAMC-MHC-021-2026",
@@ -302,13 +190,13 @@
       "objeto": "EJECUTAR LAS OBRAS PARA EL MEJORAMIENTO DE LAS CONDICIONES DE HABITABILIDAD DE TRECE (13) VIVIENDAS UBICADAS EN EL ÁREA URBANA DEL MUNICIPIO DE HATO COROZAL, DEPARTAMENTO DE CASANARE, EN EL MARCO DEL PROGRAMA DE ASIGNACIÓN DE SUBSIDIOS MUNICIPALES DE VIVIENDA EN LA MODALIDAD DE MEJORAMIENTO DE VIVIENDA",
       "valor": 490208335.0,
       "fecha_limite": "2026-12-10",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11260254",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310059",
       "region": "Casanare",
       "categoria": "Entidades Regionales",
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
-      "etapa": "Clarification submission (estado: Publicado)",
-      "id_secop": "CO1.REQ.11405618"
+      "etapa": "Manifestación de interés (Menor Cuantía) (estado: Publicado)",
+      "id_secop": "CO1.REQ.11457171"
     },
     {
       "numero_proceso": "SC-SG-SA-MC-015 DE 2026",
@@ -316,13 +204,13 @@
       "objeto": "ADQUISICIÓN Y ENTREGA DE ELEMENTOS PARA UNIDADES PRODUCTIVAS (EQUIPOS, MAQUINARIA, HERRAMIENTAS E INSUMOS) Y LA REALIZACIÓN DE PROCESOS DE CAPACITACIÓN EN EL MARCO DE LAS CONVOCATORIAS PÚBLICAS N°. 003 Y N°. 004 DE 2026, EN APLICACIÓN DE LA POLÍTICA PÚBLICA LABORAL, EMPLEO DECENTE Y EMPRENDIMIENTO DEL MUNICIPIO DE SABANALARGA, CASANARE",
       "valor": 452883404.0,
       "fecha_limite": "2026-12-10",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11254155",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11305582",
       "region": "Casanare",
       "categoria": "Entidades Regionales",
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11400211"
+      "etapa": "Manifestación de interés (Menor Cuantía) (estado: Publicado)",
+      "id_secop": "CO1.REQ.11453463"
     },
     {
       "numero_proceso": "LPMT-SDS-001-2026",
@@ -330,13 +218,27 @@
       "objeto": "PRESTACIÓN DE SERVICIO DE TRANSPORTE ESCOLAR PARA GARANTIZAR LA PERMANENCIA DE LOS ESTUDIANTES DEL ÁREA RURAL DEL MUNICIPIO DE TAURAMENA CASANARE",
       "valor": 2613723225.0,
       "fecha_limite": "2026-12-11",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11223784",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11305773",
       "region": "Casanare",
       "categoria": "Entidades Regionales",
       "estado": "Abierto",
       "modalidad": "Licitación pública",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11369736"
+      "etapa": "Presentación de oferta (estado: Publicado)",
+      "id_secop": "CO1.REQ.11453725"
+    },
+    {
+      "numero_proceso": "LPMT-SDS-002-2026",
+      "entidad": "MUNICIPIO DE TAURAMENA",
+      "objeto": "PRESTACIÓN DE SERVICIO DE ALIMENTACION ESCOLAR PARA GARANTIZAR LA PERMANENCIA DE LOS ESTUDIANTES DE LAS INSTITUCIONES EDUCATIVAS OFICIALES DEL ÁREA URBANA DEL MUNICIPIO DE TAURAMENA CASANARE",
+      "valor": 2142909644.0,
+      "fecha_limite": "2026-12-11",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11313855",
+      "region": "Casanare",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación pública",
+      "etapa": "Presentación de oferta (estado: Publicado)",
+      "id_secop": "CO1.REQ.11461505"
     },
     {
       "numero_proceso": "EMSPO- LP-001-2026",
@@ -358,13 +260,13 @@
       "objeto": "PRESTACIÓN DE SERVICIOS INTEGRALES PARA LA ATENCIÓN, CUIDADO Y BIENESTAR DE LAS PERSONAS ADULTAS MAYORES BENEFICIARIAS DEL CENTRO DÍA  PROFE BÉRTICA PEÑA  DEL MUNICIPIO DE VILLANUEVA, CASANARE, EN DESARROLLO DE LA POLÍTICA PÚBLICA DE ENVEJECIMIENTO ACTIVO Y VEJEZ CON PROTECCIÓN SOCIAL",
       "valor": 587858018.0,
       "fecha_limite": "2026-12-11",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11229124",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11309399",
       "region": "Casanare",
       "categoria": "Entidades Regionales",
       "estado": "Abierto",
       "modalidad": "Licitación pública",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11374936"
+      "etapa": "Presentación de oferta (estado: Publicado)",
+      "id_secop": "CO1.REQ.11455384"
     },
     {
       "numero_proceso": "CAS-OAJ-SAS-0015-2026",
@@ -395,20 +297,6 @@
       "id_secop": "CO1.REQ.11442646"
     },
     {
-      "numero_proceso": "LPMT-SDS-002-2026",
-      "entidad": "MUNICIPIO DE TAURAMENA",
-      "objeto": "PRESTACIÓN DE SERVICIO DE ALIMENTACION ESCOLAR PARA GARANTIZAR LA PERMANENCIA DE LOS ESTUDIANTES DE LAS INSTITUCIONES EDUCATIVAS OFICIALES DEL ÁREA URBANA DEL MUNICIPIO DE TAURAMENA CASANARE",
-      "valor": 2142909644.0,
-      "fecha_limite": "2026-12-15",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11234653",
-      "region": "Casanare",
-      "categoria": "Entidades Regionales",
-      "estado": "Abierto",
-      "modalidad": "Licitación pública",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11379380"
-    },
-    {
       "numero_proceso": "PZA-LP-007-2026",
       "entidad": "MUNICIPIO DE PAZ DE ARIPORO",
       "objeto": "AMPLIACION DEL SISTEMA INTEGRADO DE EMERGENCIA Y SEGURIDAD EN EL AREA URBANA Y RURAL DEL MUNICIPIO DE PAZ DE ARIPORO EN EL DEPARTAMENTO DE CASANARE EN EL MARCO DE LA EJECUCIÓN DEL PLAN INTEGRAL DE SEGURIDAD Y CONVIVENCIA CIUDADANA (PISCC) 2024-2027.",
@@ -435,6 +323,34 @@
       "modalidad": "Licitación pública",
       "etapa": "Presentación de observaciones (estado: Publicado)",
       "id_secop": "CO1.REQ.11409667"
+    },
+    {
+      "numero_proceso": "CAS-OAJ-SAS-0016-2026",
+      "entidad": "GOBERNACION DEL CASANARE",
+      "objeto": "PRESTAR LOS SERVICIOS PARA EL DESARROLLO DE LAS ACTIVIDADES ADMINISTRATIVAS DE SERVICIOS ASISTENCIALES, GRANJEROS, CUIDADORES DE INTERNOS Y COORDINADOR DE SEGUIMIENTO EN LAS INSTITUCIONES EDUCATIVAS OFICIALES DE LOS 18 MUNICIPIOS NO CERTIFICADOS EN EDUCACIÓN DEL DEPARTAMENTO DE CASANARE.",
+      "valor": 6567804148.0,
+      "fecha_limite": "2026-12-17",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312233",
+      "region": "Casanare",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Selección abreviada subasta inversa",
+      "etapa": "Presentación de observaciones (estado: Publicado)",
+      "id_secop": "CO1.REQ.11457345"
+    },
+    {
+      "numero_proceso": "AS-SAMC-010-2026",
+      "entidad": "ALCALDIA MUNICIPAL DE SACAMA",
+      "objeto": "CONSTRUCCIÓN, ADECUACIÓN Y MANTENIMIENTO DE LA CAPILLA MONTE CARMELO, COMO MONUMENTO HISTÓRICO, PARA EL FORTALECIMIENTO DEL PATRIMONIO CULTURAL Y RELIGIOSO DEL MUNICIPIO DE SÁCAMA, DEPARTAMENTO DE CASANARE",
+      "valor": 464539948.0,
+      "fecha_limite": "2026-12-21",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310653",
+      "region": "Casanare",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Selección Abreviada de Menor Cuantía",
+      "etapa": "Presentación de observaciones (estado: Publicado)",
+      "id_secop": "CO1.REQ.11457890"
     },
     {
       "numero_proceso": "MYCA-SED-LP-007-2026",
@@ -465,74 +381,18 @@
       "id_secop": "CO1.REQ.11436820"
     },
     {
-      "numero_proceso": "PE-GB-019-2026",
-      "entidad": "GOBERNACIÓN DE BOYACÁ",
-      "objeto": "CONVENIO DE  ASOCIACION. GC2-FORTALECER LA AMPLIACIÓN DE LA COBERTURA DE LA RADIO PÚBLICA DE BOYACÁ, PARA ENGRANDECER CULTURALMENTE LA PRESENCIA EN LOS TERRITORIOS Y PROMOVIENDO CONTENIDOS QUE RECONOZCAN LA DIVERSIDAD, LAS TRADICIONES Y LAS VOCES DE LAS COMUNIDADES BOYACENSES.",
-      "valor": 800000000.0,
-      "fecha_limite": "2026-12-02",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11293488",
-      "region": "Boyacá",
-      "categoria": "Entidades Regionales",
-      "estado": "Abierto",
-      "modalidad": "Contratación régimen especial (con ofertas)",
-      "etapa": "Presentación de oferta (estado: Publicado)",
-      "id_secop": "CO1.REQ.11435844"
-    },
-    {
-      "numero_proceso": "SA-SI-GB-014-2026",
-      "entidad": "GOBERNACIÓN DE BOYACÁ",
-      "objeto": "CONTRATO DE COMPRAVENTA. GC6 - SUMINISTRO DE ELEMENTOS PARA EL FORTALECIMIENTO DE LA CAPACIDAD TÉCNICA Y OPERATIVA A TRAVÉS DE LA ADQUISICIÓN DE RECURSOS TECNOLÓGICOS PARA EL MEJORAMIENTO DE LA GESTIÓN DE LA SECRETARÍA DE EDUCACIÓN DE BOYACÁ",
-      "valor": 627725361.0,
-      "fecha_limite": "2026-12-03",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11253711",
-      "region": "Boyacá",
-      "categoria": "Entidades Regionales",
-      "estado": "Abierto",
-      "modalidad": "Selección abreviada subasta inversa",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11102781"
-    },
-    {
-      "numero_proceso": "PC-MT-LP-005-2026",
-      "entidad": "MUNICIPIO DE TIBASOSA",
-      "objeto": "FORTALECIMIENTO DE LA SEGURIDAD EN EL MUNICIPIO DE TIBASOSA, MEDIANTE LA ADQUISICIÓN, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DE LA PRIMERA FASE DEL CIRCUITO CERRADO DE VIDEO VIGILANCIA CON EL FIN DE CONSERVAR Y DE FORTALECER LA SEGURIDAD CIUDADANA DE SUS HABITANTES",
-      "valor": 1122081120.0,
-      "fecha_limite": "2026-12-03",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11204266",
-      "region": "Boyacá",
-      "categoria": "Entidades Regionales",
-      "estado": "Abierto",
-      "modalidad": "Licitación pública",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11350500"
-    },
-    {
-      "numero_proceso": "SA-ITBOY-006-2026",
-      "entidad": "ITBOY",
-      "objeto": "ADQUISICION DE BASCULA ELECTRONICA PORTATIL PESA EJES, GRUA Y MOTOCICLETAS PARA EL FORTALECIMIENTO DE LA CAPACIDAD OPERATIVA DEL INSTITUTO DE TRANSITO DE BOYACA - ITBOY, EN CUMPLIMIENTO DE LOS PROYECTOS DE INVERSION DENOMINADOS IMPLEMENTACIÓN DE MECANISMOS DE CONTROL Y MONITOREO DEL TRANSITO VEHICULAR EN EL DEPARTAMENTO DE BOYACA, OPTIMIZACION DE LA CAPACIDAD OPERATIVA PARA LA PROTECCION DE LA MOVILIDAD Y LA SEGURIDAD VIAL EN EL DEPARTAMENTO DE BOYACA´ Y CONSOLIDACIÓN DE MECANISMOS PARA EL CO",
-      "valor": 466600500.0,
-      "fecha_limite": "2026-12-03",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11286624",
-      "region": "Boyacá",
-      "categoria": "Entidades Regionales",
-      "estado": "Abierto",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "etapa": "Manifestación de interés (Menor Cuantía) (estado: Publicado)",
-      "id_secop": "CO1.REQ.11434585"
-    },
-    {
       "numero_proceso": "SA-AMT-0102026",
       "entidad": "MUNICIPIO DE TUNJA/",
       "objeto": "MEG-65 PRESTACIÓN DE SERVICIOS PARA BRINDAR EL PROGRAMA DE ATENCIÓN INTEGRAL A LAS PERSONAS MAYORES DEL MUNICIPIO DE TUNJA, DENTRO DEL SUBPROGRAMA  AÑOS CON PROPOSITO  DE LA SECRETARIA DE LA MUJER EQUIDAD DE GÉNERO E INLCUSIÓN SOCIAL.",
       "valor": 2980050146.0,
       "fecha_limite": "2026-12-04",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11252361",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11303036",
       "region": "Boyacá",
       "categoria": "Entidades Regionales",
       "estado": "Abierto",
       "modalidad": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11396810"
+      "etapa": "Presentación de oferta (estado: Publicado)",
+      "id_secop": "CO1.REQ.11450239"
     },
     {
       "numero_proceso": "SA-SI-GB-020-2026",
@@ -568,13 +428,13 @@
       "objeto": "CONSTRUCCIÓN FASE 1 PARA LA AMPLIACIÓN Y OPTIMIZACIÓN DEL ACUEDUCTO DE LA VEREDA GUARCA DEL MUNICIPIO DE SOCOTÁ, DEPARTAMENTO DE BOYACÁ",
       "valor": 489974060.0,
       "fecha_limite": "2026-12-04",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11278526",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310846",
       "region": "Boyacá",
       "categoria": "Entidades Regionales",
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
-      "etapa": "Manifestación de interés (Menor Cuantía) (estado: Publicado)",
-      "id_secop": "CO1.REQ.11426065"
+      "etapa": "Presentación de oferta (estado: Publicado)",
+      "id_secop": "CO1.REQ.11459012"
     },
     {
       "numero_proceso": "PC-MT-LP-004-2026",
@@ -596,13 +456,27 @@
       "objeto": "CONSTRUCCION SISTEMAS ALCANTARILLADOS, CALLE 9 ENTRE CARRERAS 5 Y 4, SECTOR SENDEROS CRA 3 A CALLE 5A Y BARRIO SAN PEDRO, MUNICIPIO DE FIRAVITOBA DEPARTAMENTO DE BOYACA",
       "valor": 461425224.0,
       "fecha_limite": "2026-12-07",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11263062",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11306690",
       "region": "Boyacá",
       "categoria": "Entidades Regionales",
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
-      "etapa": "Clarification submission (estado: Publicado)",
-      "id_secop": "CO1.REQ.11401664"
+      "etapa": "Manifestación de interés (Menor Cuantía) (estado: Publicado)",
+      "id_secop": "CO1.REQ.11448509"
+    },
+    {
+      "numero_proceso": "IPVO-043-2026",
+      "entidad": "TIERRASUA S.A.S",
+      "objeto": "SUMINISTRO E INSTALACION DE MATERIALES PARA MANTENIMIENTO Y MEJORAMIENTO EN SECTORES DE LA VIA CON CODIGO 6102, SOGAMOSO-PESCA, EN LOS MUNICIPIOS DE SOGAMOSO Y FIRAVITOBA, EN CUMPLIMIENTO AL CONVENIO INTERADMINISTRATIVO N° CO1.PCCNTR.8562435/3827 DE 2025, CUYO OBJETO ES AUNAR ESFUERZOS ENTRE EL DEPARTAMENTO DE BOYACÁ Y TIERRASUA S.A.S. PARA EL APOYO AL MEJORAMIENTO MANTENIMIENTO Y REHABILITACIÓN DE LA RED VIAL SECUNDARIA Y TERCIARIA DEL DEPARTAMENTO DE BOYACÁ",
+      "valor": 631685117.0,
+      "fecha_limite": "2026-12-07",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312784",
+      "region": "Boyacá",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Contratación régimen especial (con ofertas)",
+      "etapa": "Fase de ofertas (estado: Publicado)",
+      "id_secop": "CO1.REQ.11460328"
     },
     {
       "numero_proceso": "CHQ-LP-005-2026",
@@ -610,13 +484,13 @@
       "objeto": "MANTENIMIENTO DE LA INFRAESTRUCTURA VIAL URBANA A TRAVÉS DE OBRAS DE REPARCHEO Y BACHEO EN DIFERENTES TRAMOS VIALES DEL MUNICIPIO DE CHIQUINQUIRÁ - BOYACÁ",
       "valor": 1308411214.0,
       "fecha_limite": "2026-12-08",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11246466",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310887",
       "region": "Boyacá",
       "categoria": "Entidades Regionales",
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11389632"
+      "etapa": "Fase de Selección (Presentación de ofertas) (estado: Publicado)",
+      "id_secop": "CO1.REQ.11458879"
     },
     {
       "numero_proceso": "SA-GB-022-2026",
@@ -703,20 +577,6 @@
       "id_secop": "CO1.REQ.11351784"
     },
     {
-      "numero_proceso": "MSN SA 012 DE 2026",
-      "entidad": "ALCALDIA MUNICIPAL DE SATIVANORTE",
-      "objeto": "ADQUISICIONES DE ELEMENTOS PARA CANAL DE RIEGO Y SISTEMAS DE ALAMCENAMIENTO DE AGUA. ADQUISICIONES DE ELEMENTOS Y ACCESORIOS PARA EL FORTALECIMIENTO Y TECNIFICACION DEL CANAL DE RIEGO DE LA VEREDA EL DATAL SECTOR MARIQUITA, DE LOS SISTEMAS DE ALMACENAMIENTO DE AGUA POTABLE DE LA VEREDA LA ESTANCIA Y DE LA RED DE ADUCCION DEL ACUEDUCTO DE LA VEREDA DE OCAVITA DEL MUNICIPIO DE SATIVANORTE",
-      "valor": 488625000.0,
-      "fecha_limite": "2026-12-11",
-      "link": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index",
-      "region": "Boyacá",
-      "categoria": "Entidades Regionales",
-      "estado": "Abierto",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "etapa": "Borrador",
-      "id_secop": "CO1.REQ.11441179"
-    },
-    {
       "numero_proceso": "LP-AMT-0062026",
       "entidad": "MUNICIPIO DE TUNJA/",
       "objeto": "Suministro, entrega y distribución de un complemento alimentario del programa de alimentación escolar PAE; durante la jornada escolar a los niños, niñas, adolescentes y jóvenes matriculados en las instituciones educativas oficiales del municipio de Tunja, acorde a los lineamientos vigentes emitidos por la Unidad Administrativa Especial para la Alimentación Escolar Alimentos para Aprender",
@@ -729,6 +589,34 @@
       "modalidad": "Licitación pública",
       "etapa": "Presentación de observaciones (estado: Publicado)",
       "id_secop": "CO1.REQ.11400037"
+    },
+    {
+      "numero_proceso": "MSN SA 012 DE 2026",
+      "entidad": "ALCALDIA MUNICIPAL DE SATIVANORTE",
+      "objeto": "ADQUISICIONES DE ELEMENTOS PARA CANAL DE RIEGO Y SISTEMAS DE ALAMCENAMIENTO DE AGUA. ADQUISICIONES DE ELEMENTOS Y ACCESORIOS PARA EL FORTALECIMIENTO Y TECNIFICACION DEL CANAL DE RIEGO DE LA VEREDA EL DATAL SECTOR MARIQUITA, DE LOS SISTEMAS DE ALMACENAMIENTO DE AGUA POTABLE DE LA VEREDA LA ESTANCIA Y DE LA RED DE ADUCCION DEL ACUEDUCTO DE LA VEREDA DE OCAVITA DEL MUNICIPIO DE SATIVANORTE",
+      "valor": 488625000.0,
+      "fecha_limite": "2026-12-14",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11302639",
+      "region": "Boyacá",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Selección Abreviada de Menor Cuantía",
+      "etapa": "Presentación de observaciones (estado: Publicado)",
+      "id_secop": "CO1.REQ.11441179"
+    },
+    {
+      "numero_proceso": "MB-CM-002-2026",
+      "entidad": "MUNICIPIO DE BELEN.",
+      "objeto": "PLAN MAESTRO DE ACUEDUCTO. REALIZAR LA FORMULACIÓN DEL PLAN MAESTRO DE ACUEDUCTO (PMACU) DEL MUNICIPIO DE BELÉN, BOYACÁ",
+      "valor": 498445951.0,
+      "fecha_limite": "2026-12-15",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312271",
+      "region": "Boyacá",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Concurso de méritos abierto",
+      "etapa": "Presentación de observaciones (estado: Publicado)",
+      "id_secop": "CO1.REQ.11460052"
     },
     {
       "numero_proceso": "PC-AMA-LP-001-2026",
@@ -755,7 +643,7 @@
       "categoria": "Entidades Regionales",
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
+      "etapa": "Presentación de observaciones (estado: Evaluación)",
       "id_secop": "CO1.REQ.11375110"
     },
     {
@@ -829,6 +717,20 @@
       "id_secop": "CO1.REQ.11423675"
     },
     {
+      "numero_proceso": "SAMC - 013 - 2026",
+      "entidad": "MUNICIPIO DE OTANCHE",
+      "objeto": "RESTAURACIÓN ECOLÓGICA PARA LA REHABILITACIÓN Y CONSERVACIÓN DEL PREDIO DENOMINADO EL PRADO EN EL MUNICIPIO DE OTANCHE, BOYACÁ",
+      "valor": 487692342.0,
+      "fecha_limite": "2026-12-21",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11311968",
+      "region": "Boyacá",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Selección Abreviada de Menor Cuantía",
+      "etapa": "Presentación de observaciones (estado: Publicado)",
+      "id_secop": "CO1.REQ.11458047"
+    },
+    {
       "numero_proceso": "LP-MS-0142026",
       "entidad": "MUNICIPIO DE SOGAMOSO",
       "objeto": "PRESTAR EL SERVICIO DE ALIMENTACIÓN ESCOLAR QUE BRINDE EL COMPLEMENTO ALIMENTARIO DURANTE LA JORNADA ESTUDIANTIL A LOS TITULARES DE DERECHO, MATRICULADOS EN LAS INSTITUCIONES EDUCATIVAS OFICIALES DEL MUNICIPIO DE SOGAMOSO, ACORDE A LOS LINEAMIENTOS TÉCNICOS Y ADMINISTRATIVOS VIGENTES DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR PAE.",
@@ -857,25 +759,11 @@
       "id_secop": "CO1.REQ.11401704"
     },
     {
-      "numero_proceso": "26001574 H4",
-      "entidad": "AEROCIVIL",
-      "objeto": "63500C2192 REALIZAR LAS OBRAS PARA LA ADECUACION ASCENSOR EN TORRE DE CONTROL DEL AEROPUERTO CAMILO DAZA DE CUCUTA",
-      "valor": 1000000000.0,
-      "fecha_limite": "2026-12-02",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11229915",
-      "region": "Norte de Santander",
-      "categoria": "Aeronáutica Civil",
-      "estado": "Abierto",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "etapa": "Presentación de observaciones (estado: Evaluación)",
-      "id_secop": "CO1.REQ.11372866"
-    },
-    {
       "numero_proceso": "LP-SGMES-05216-2026",
       "entidad": "Gobernación Norte de Santander*",
       "objeto": "FV - MUNICIPIOS FRIOS NORTE DE SANTANDER. CONTRATAR, A TODO COSTO, EL SUMINISTRO, TRANSPORTE, MONTAJE, INSTALACIÓN, PRUEBAS Y PUESTA EN FUNCIONAMIENTO DE SISTEMAS SOLARES FOTOVOLTAICOS INDIVIDUALES E INTEGRALES PARA LA ELECTRIFICACIÓN RURAL EN LOS MUNICIPIOS DE LAS SUBREGIONES SURORIENTAL Y SUROCCIDENTAL DEL DEPARTAMENTO DE NORTE DE SANTANDER, EN EL MARCO DEL PROYECTO BPIN 202600000020124",
       "valor": 2908031587.0,
-      "fecha_limite": "2026-12-04",
+      "fecha_limite": "2026-12-09",
       "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11289812",
       "region": "Norte de Santander",
       "categoria": "Energía Solar Fotovoltaica",
@@ -883,6 +771,20 @@
       "modalidad": "Licitación pública Obra Publica",
       "etapa": "Fase de Selección (Presentación de ofertas) (estado: Publicado)",
       "id_secop": "CO1.REQ.11438009"
+    },
+    {
+      "numero_proceso": "26001574 H4",
+      "entidad": "AEROCIVIL",
+      "objeto": "63500C2192 REALIZAR LAS OBRAS PARA LA ADECUACION ASCENSOR EN TORRE DE CONTROL DEL AEROPUERTO CAMILO DAZA DE CUCUTA",
+      "valor": 1000000000.0,
+      "fecha_limite": "2026-12-09",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11304920",
+      "region": "Norte de Santander",
+      "categoria": "Aeronáutica Civil",
+      "estado": "Abierto",
+      "modalidad": "Selección Abreviada de Menor Cuantía",
+      "etapa": "Pré-Calificación de competidores (estado: Publicado)",
+      "id_secop": "CO1.REQ.11417785"
     },
     {
       "numero_proceso": "SAMC-08-2026",
@@ -904,13 +806,13 @@
       "objeto": "ADQUIRIR SUSCRIPCIONES DE LICENCIAMIENTO DE SOFTWARE ESPECIALIZADO AUTODESK. 68000C1762 ADQUIRIR SUSCRIPCIONES DE LICENCIAMIENTO DE SOFTWARE ESPECIALIZADO AUTODESK",
       "valor": 414863329.0,
       "fecha_limite": "2026-12-07",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11256298",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11311360",
       "region": "Aerocivil - Nivel Central (sede Bogotá)",
       "categoria": "Aeronáutica Civil",
       "estado": "Abierto",
       "modalidad": "Selección abreviada subasta inversa",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11398358"
+      "etapa": "Presentación de oferta (estado: Publicado)",
+      "id_secop": "CO1.REQ.11458644"
     },
     {
       "numero_proceso": "26001601 H3 DE 2026",
@@ -941,90 +843,6 @@
       "id_secop": "CO1.REQ.11423964"
     },
     {
-      "numero_proceso": "26001616 H4",
-      "entidad": "AEROCIVIL",
-      "objeto": "63400C2179 MANTENER LA INFRAESTRUCTURA AEROPORTUARIA DE EDIFICACIONES LADO TIERRA DEL AEROPUERTO ANTONIO NARIÑO, UBICADO EN CHACHAGÜÍ, QUE SIRVE A LA CIUDAD DE PASTO",
-      "valor": 174991180.0,
-      "fecha_limite": "2026-12-03",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11294845",
-      "region": "Aerocivil - Regional Occidente (sede Cali)",
-      "categoria": "Aeronáutica Civil",
-      "estado": "Abierto",
-      "modalidad": "Mínima cuantía",
-      "etapa": "Fase de ofertas (estado: Publicado)",
-      "id_secop": "CO1.REQ.11442276"
-    },
-    {
-      "numero_proceso": "26001619 H4",
-      "entidad": "AEROCIVIL",
-      "objeto": "63400C2194 MANTENER LA INFRAESTRUCTURA AEROPORTUARIA DE EDIFICACIONES LADO TIERRA AEROPUERTO JUAN CASIANO SOLIS DE GUAPI",
-      "valor": 174985588.0,
-      "fecha_limite": "2026-12-03",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11294916",
-      "region": "Aerocivil - Regional Occidente (sede Cali)",
-      "categoria": "Aeronáutica Civil",
-      "estado": "Abierto",
-      "modalidad": "Mínima cuantía",
-      "etapa": "Presentación de oferta (estado: Publicado)",
-      "id_secop": "CO1.REQ.11442488"
-    },
-    {
-      "numero_proceso": "26001620 H4",
-      "entidad": "AEROCIVIL",
-      "objeto": "63400C2190 MANTENER LA INFRAESTRUCTURA AEROPORTUARIA DE EDIFICACIONES LADO TIERRA AEROPUERTO GERARDO TOVAR LOPEZ DE BUENAVENTURA",
-      "valor": 174998645.0,
-      "fecha_limite": "2026-12-03",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11294688",
-      "region": "Aerocivil - Regional Occidente (sede Cali)",
-      "categoria": "Aeronáutica Civil",
-      "estado": "Abierto",
-      "modalidad": "Mínima cuantía",
-      "etapa": "Presentación de oferta (estado: Publicado)",
-      "id_secop": "CO1.REQ.11442809"
-    },
-    {
-      "numero_proceso": "26001560 H3 DE 2026",
-      "entidad": "AEROCIVIL",
-      "objeto": "63600C1181 IMPLEMENTAR PROGRAMA DE GESTIÓN SOCIAL INSTITUCIONAL EN LOS AEROPUERTOS DE LA\nREGIONAL ORIENTE",
-      "valor": 299564400.0,
-      "fecha_limite": "2026-12-02",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11236340",
-      "region": "Aerocivil - Regional Oriente (sede Villavicencio)",
-      "categoria": "Aeronáutica Civil",
-      "estado": "Abierto",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11382862"
-    },
-    {
-      "numero_proceso": "26001561 H1 DE 2026",
-      "entidad": "AEROCIVIL",
-      "objeto": "63600C1717 ADQUIRIR Y RECARGAR LOS SISTEMAS DE PAGO ELECTRONICO (CHIP) DE PEAJES PARA LOS VEHÍCULOS DE LA REGIONAL ORIENTE (GRUPO MANTENIMIENTO)",
-      "valor": 15000000.0,
-      "fecha_limite": "2026-12-03",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11267167",
-      "region": "Aerocivil - Regional Oriente (sede Villavicencio)",
-      "categoria": "Aeronáutica Civil",
-      "estado": "Abierto",
-      "modalidad": "Mínima cuantía",
-      "etapa": "Presentación de oferta (estado: Publicado)",
-      "id_secop": "CO1.REQ.11413291"
-    },
-    {
-      "numero_proceso": "26001595 H2 DE 2026",
-      "entidad": "AEROCIVIL",
-      "objeto": "63600C1798 ADQURIR MUEBLES Y ENSERES PARA ESTACIONES DEL GRUPO SEI DE  LOS AEROPUERTOS DE LA REGIONAL ORIENTE. 63600C1798 ADQUIRIR MUEBLES Y ENSERES PARA ESTACIONES DEL GRUPO SEI DE LOS AEROPUERTOS DE LA \nREGIONAL ORIENTE",
-      "valor": 500000000.0,
-      "fecha_limite": "2026-12-03",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11281434",
-      "region": "Aerocivil - Regional Oriente (sede Villavicencio)",
-      "categoria": "Aeronáutica Civil",
-      "estado": "Abierto",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11428822"
-    },
-    {
       "numero_proceso": "AMJI LP 003 DE 2026",
       "entidad": "ALCALDIA MUNICIPAL DE LA JAGUA DE IBIRICO",
       "objeto": "IMPLEMENTACIÓN DE UN SISTEMA DE ENERGÍA SOLAR FOTOVOLTAICA PARA LA MODERNIZACIÓN ENERGÉTICA DEL CENTRO ADMINISTRATIVO MUNICIPAL DE LA JAGUA DE IBIRICO, CESAR",
@@ -1039,20 +857,6 @@
       "id_secop": "CO1.REQ.11430013"
     },
     {
-      "numero_proceso": "SAM-01-2206",
-      "entidad": "MINISTERIO DE MINAS Y ENERGIA",
-      "objeto": "Contratar el servicio de fiducia mercantil para el recaudo, administración, inversión, giro y pago de los recursos aportados al Fondo de Energías No Convencionales y Gestión Eficiente de la Energía -",
-      "valor": 5947112295.0,
-      "fecha_limite": "2026-12-03",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11294700",
-      "region": "Distrito Capital de Bogotá",
-      "categoria": "Energía Solar Fotovoltaica",
-      "estado": "Abierto",
-      "modalidad": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
-      "etapa": "Presentación de oferta (estado: Publicado)",
-      "id_secop": "CO1.REQ.11442737"
-    },
-    {
       "numero_proceso": "SUBASTA INVERSA No. 026-2026 MDN-UGG-DA",
       "entidad": "MINISTERIO DE DEFENSA NACIONAL",
       "objeto": "SUSCRIPCION DE  LAS LICENCIAS ORION SOLAR WINDS Y DEL SERVICIO DE MONITOREO DE  LA INFRAESTRUCTURA DE TI, PARA LA UNIDAD DE GESTION GENERAL DEL  MINISTERIO DE DEFENSA NACIONAL",
@@ -1065,6 +869,20 @@
       "modalidad": "Selección abreviada subasta inversa",
       "etapa": "Presentación de oferta (estado: Publicado)",
       "id_secop": "CO1.REQ.11416757"
+    },
+    {
+      "numero_proceso": "FDRS-SAMC-409-2026(168975)",
+      "entidad": "ALCALDIA LOCAL DE SUMAPAZ",
+      "objeto": "CONTRATAR A PRECIOS UNITARIOS FIJOS, CON FORMULA DE REAJUSTE Y MONTO AGOTABLE, LA CONSTRUCCIÓN DE \nESTRUCTURAS DE SOPORTE, INSTALACION Y PUESTA EN MARCHA DE SISTEMAS DE TRANSFERENCIA TERMICA PARA EL CALENTAMIENTO DE AGUA MEDIANTE ENERGIA SOLAR, EN LA LOCALIDAD DE SUMAPAZ",
+      "valor": 1203373437.0,
+      "fecha_limite": "2026-12-18",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11305592",
+      "region": "Distrito Capital de Bogotá",
+      "categoria": "Energía Solar Fotovoltaica",
+      "estado": "Abierto",
+      "modalidad": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
+      "etapa": "Presentación de observaciones (estado: Publicado)",
+      "id_secop": "CO1.REQ.11453091"
     }
   ]
 }

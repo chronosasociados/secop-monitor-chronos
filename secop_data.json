@@ -1,6 +1,6 @@
 {
   "generado": "2026-12-29",
-  "total": 89,
+  "total": 91,
   "procesos": [
     {
       "numero_proceso": "SU-02-IN-013-2026",
@@ -798,6 +798,21 @@
       "fuente": "SECOP II"
     },
     {
+      "numero_proceso": "MT-CMA-002-2026",
+      "entidad": "ALCALDÍA MUNICIPAL DE TOTA",
+      "objeto": "INTERVENTORIA INTEGRAL PARA EL CONVENIO DE COOPERACIÓN Y COFINANCIACIÓN N° MT-COCO-001-2026, CELEBRADO ENTRE MADIGAS INGENIEROS S.A. E.S.P. Y EL MUNICIPIO DE TOTA, CUYO OBJETO CORRESPONDE A AUNAR ESFUERZOS TÉCNICOS, ADMINISTRATIVOS Y FINANCIEROS PARA EL DESARROLLO Y EJECUCIÓN DEL PROYECTO DENOMINADO  CONSTRUCCIÓN REDES DE DISTRIBUCIÓN Y COMERCIALIZACIÓN DE GAS NATURAL DOMICILIARIO PARA LAS VEREDAS TOTA, GUAQUIRA, TOQUECHA Y LA PUERTA DEL MUNICIPIO DE TOTA DEL DEPARTAMENTO DE BOYACÁ",
+      "valor": 84251586.0,
+      "fecha_limite": "2027-01-05",
+      "link": "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index",
+      "region": "Boyacá",
+      "categoria": "Interventoría Gas Domiciliario",
+      "estado": "Abierto",
+      "modalidad": "Concurso de méritos abierto",
+      "etapa": "Borrador",
+      "id_secop": "CO1.REQ.11518898",
+      "fuente": "SECOP II"
+    },
+    {
       "numero_proceso": "SA-SI-GB-021-2026",
       "entidad": "GOBERNACIÓN DE BOYACÁ",
       "objeto": "CONTRATO DE COMPRAVENTA. SUMINISTRO Y DOTACIÓN PARA LA PUESTA EN MARCHA DE LAS CASAS \nY/O TERRITORIOS ABRIGO EN LOS MUNICIPIOS DE SOGAMOSO, SANTA SOFIA, \nMOTAVITA, PAYA, BUSBANZA, LA UVITA, DUITAMA Y TERMINAL DE TUNJA DEL \nDEPARTAMENTO DE BOYACÁ - LOTES 4 Y 5",
@@ -1336,6 +1351,21 @@
       "etapa": "Presentación de observaciones (estado: Publicado)",
       "id_secop": "CO1.REQ.11522812",
       "fuente": "SECOP II"
+    },
+    {
+      "numero_proceso": "Concurso De Méritos 007 De 2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE CARMEN DE APICALÁ (Tolima)",
+      "objeto": "INTERVENTORIA AL CONVENIO DE COOPERACION SUSCRITO ENTRE EL MUNICIPIO DE CARMEN DE APICALA TOLIMA Y DISTRISERVICIOS S.A. E.S.P.; CUYO OBJETO CORRESPONDE A: AUNAR ESFUERZOS ENTRE EL MUNICIPIO DE CARMEN DE APICALA TOLIMA Y DISTRISERVICIOS S.A. E.S.P.; PARA ADELANTAR LAS INTERVENCIONES DE INFRAESTRUCTURA Y OTORGAR SUBSIDIOS PARA EL ACCESO AL SERVICIO PUBLICO DOMICILIARIO DE GAS COMBUSTIBLE; MEDIANTE LA CONEXION DOMICILIARIA Y LA INSTALACION DE REDES INTERNAS EN SECTORES RURALES PRIORIZADOS DEL MUNICIPIO",
+      "valor": 238970681.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-15-14863220",
+      "region": "Tolima",
+      "categoria": "Interventoría Gas Domiciliario",
+      "estado": "Abierto",
+      "modalidad": "Concurso de Méritos Abierto",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-15-14863220",
+      "fuente": "SECOP I"
     }
   ]
 }

@@ -1,21 +1,7 @@
 {
-  "generado": "2026-12-25",
-  "total": 50,
+  "generado": "2026-12-29",
+  "total": 47,
   "procesos": [
-    {
-      "numero_proceso": "SIP - FRL - SGDS - 045 - 2026",
-      "entidad": "MUNICIPIO DE FORTUL",
-      "objeto": "IMPLEMENTACIÓN DEL SERVICIO DE ALIMENTACIÓN ESCOLAR EN SEDES EDUCATIVAS DEL MUNICIPIO DE FORTUL, DEPARTAMENTO DE ARAUCA",
-      "valor": 445132800.0,
-      "fecha_limite": "2026-12-28",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11393643",
-      "region": "Arauca",
-      "categoria": "Entidades Regionales",
-      "estado": "Abierto",
-      "modalidad": "Selección abreviada subasta inversa",
-      "etapa": "Presentación de oferta (estado: Publicado)",
-      "id_secop": "CO1.REQ.11540578"
-    },
     {
       "numero_proceso": "SU-02-IN-013-2026",
       "entidad": "DEPARTAMENTO DEL ARAUCA",
@@ -337,20 +323,6 @@
       "modalidad": "Selección Abreviada de Menor Cuantía",
       "etapa": "En aprobación",
       "id_secop": "CO1.REQ.11543860"
-    },
-    {
-      "numero_proceso": "SAMC-014-2026",
-      "entidad": "ALCALDIA MUNICIPAL DE PAUNA",
-      "objeto": "CONSTRUCCIÓN DE PAVIMENTO RÍGIDO Y MEJORAMIENTO VIAL DE LA CALLE 4A, ENTRE CARRERAS 1A Y 1A OESTE, EN EL CASCO URBANO DEL MUNICIPIO DE PAUNA, BOYACA",
-      "valor": 490226433.0,
-      "fecha_limite": "2026-12-28",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11392241",
-      "region": "Boyacá",
-      "categoria": "Entidades Regionales",
-      "estado": "Abierto",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "etapa": "Manifestación de interés (Menor Cuantía) (estado: Publicado)",
-      "id_secop": "CO1.REQ.11540587"
     },
     {
       "numero_proceso": "LIC 004 DE 2026",
@@ -687,20 +659,6 @@
       "modalidad": "Selección Abreviada de Menor Cuantía",
       "etapa": "Presentación de oferta (estado: Publicado)",
       "id_secop": "CO1.REQ.11534218"
-    },
-    {
-      "numero_proceso": "LP-MP-004 2026",
-      "entidad": "MUNICIPIO DE PLATO",
-      "objeto": "CONSTRUCCION DE SISTEMA FOTOVOLTAICO PARA LAS INSTALACIONES DEL PALACIO MUNICIPAL DE PLATO MAGDALENA",
-      "valor": 743722945.0,
-      "fecha_limite": "2026-12-28",
-      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11378473",
-      "region": "Magdalena",
-      "categoria": "Energía Solar Fotovoltaica",
-      "estado": "Abierto",
-      "modalidad": "Licitación pública Obra Publica",
-      "etapa": "Fase de Selección (Presentación de ofertas) (estado: Publicado)",
-      "id_secop": "CO1.REQ.11519383"
     }
   ]
 }

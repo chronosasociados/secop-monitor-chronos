@@ -35,7 +35,11 @@ independientes:
      actualización de POT, PBOT, EOT y similares, de CUALQUIER entidad del
      país, desde VALOR_MINIMO_POT.
 
-Los criterios 2 a 5 se buscan en SECOP II y en SECOP I; Aerocivil solo publica
+  6. INTERVENTORÍA DE GAS DOMICILIARIO — interventorías de obras de redes,
+     conexiones o instalaciones de gas natural / GLP domiciliario, de
+     CUALQUIER entidad del país, desde VALOR_MINIMO_GAS.
+
+Los criterios 2 a 6 se buscan en SECOP II y en SECOP I; Aerocivil solo publica
 en SECOP II.
 
 "Vigente" significa:
@@ -100,6 +104,10 @@ CAT_SOLAR = "Energía Solar Fotovoltaica"
 CAT_REGIONAL = "Entidades Regionales"
 CAT_ALIMENTOS = "Suministro de Alimentos"
 CAT_POT = "Ordenamiento Territorial"
+CAT_GAS = "Interventoría Gas Domiciliario"
+
+# Criterio 6: interventoría de gas domiciliario, todo el país. 0 = sin mínimo.
+VALOR_MINIMO_GAS = 0
 
 # Criterio 4: alimentos, solo en los departamentos de VALOR_MINIMO_REGIONAL.
 VALOR_MINIMO_ALIMENTOS = 100_000_000
@@ -648,6 +656,52 @@ def coincide_pot(texto_norm: str) -> bool:
     return bool(m and m.start() < 40)
 
 
+# Interventoría de gas: la consulta trae TODAS las interventorías vigentes
+# (filtro de fecha primero y un solo "like": datos.gov.co falla con búsquedas
+# de texto pesadas) y Python exige que el objeto sea de gas domiciliario.
+def where_gas(hoy: datetime.date) -> str:
+    w = (
+        f"fecha_de_recepcion_de >= '{_fecha_iso(hoy)}' "
+        "AND upper(descripci_n_del_procedimiento) like '%INTERVENTOR%'"
+    )
+    return w + (f" AND precio_base >= {VALOR_MINIMO_GAS}" if VALOR_MINIMO_GAS else "")
+
+
+def where_gas_secop1(hoy: datetime.date) -> str:
+    w = f"{_where_secop1_base(hoy)} AND upper(detalle_del_objeto_a_contratar) like '%INTERVENTOR%'"
+    return w + (f" AND cuantia_proceso >= {VALOR_MINIMO_GAS}" if VALOR_MINIMO_GAS else "")
+
+
+_RE_INTERVENTORIA = re.compile(r"\bINTERVENTORI\w*")
+_RE_GAS = re.compile(
+    r"\bGAS(?:ES)?\s+(?:NATURAL|DOMICILIARI\w*|PROPANO|LICUADO|COMBUSTIBLE|POR\s+REDES?)\b"
+    r"|\bGASIFICACION\b|\bGLP\b"
+    r"|\bMASIFICACION\s+(?:\w+\s+){0,3}?GAS\b"
+    r"|\b(?:REDES?|SISTEMAS?|CONEXIONES|CONEXION|ACOMETIDAS?|INSTALACIONES|INSTALACION|DISTRIBUCION|"
+    r"INFRAESTRUCTURA|SERVICIOS?)\s+(?:\w+\s+){0,4}?DE\s+GAS\b"
+)
+
+
+def coincide_gas(texto_norm: str) -> bool:
+    return bool(_RE_INTERVENTORIA.search(texto_norm) and _RE_GAS.search(texto_norm))
+
+
+def obtener_gas(hoy: datetime.date) -> list[dict]:
+    return [
+        p for p in _consultar(where_gas(hoy))
+        if coincide_gas(_texto_proceso(p)) and esta_vigente(p, hoy) and _valor(p) >= VALOR_MINIMO_GAS
+    ]
+
+
+def obtener_gas_secop1(hoy: datetime.date) -> list[dict]:
+    resultado = []
+    for r in _consultar(where_gas_secop1(hoy), DATASET_SECOP1_URL, _ORDEN_SECOP1):
+        p = normalizar_secop1(r)
+        if coincide_gas(_texto_proceso(p)) and esta_vigente_secop1(p) and _valor(p) >= VALOR_MINIMO_GAS:
+            resultado.append(p)
+    return resultado
+
+
 def obtener_alimentos(hoy: datetime.date) -> list[dict]:
     resultado = []
     for p in _consultar(where_alimentos(hoy)):
@@ -929,6 +983,8 @@ def _categoria_base44(p: dict) -> str:
         return CAT_SOLAR
     if "pot" in cats:
         return CAT_POT
+    if "gas" in cats:
+        return CAT_GAS
     if "alimentos" in cats:
         return CAT_ALIMENTOS
     return CAT_REGIONAL
@@ -955,11 +1011,11 @@ def a_registro_base44(p: dict) -> dict:
 
 
 ETIQUETAS = {
-    "aero": "Aerocivil", "solar": "Solar / energías", "pot": "Ordenamiento territorial",
+    "aero": "Aerocivil", "solar": "Solar / energías", "pot": "Ordenamiento territorial", "gas": "Interventoría gas",
     "alimentos": "Alimentos", "regional": "Entidad regional",
 }
-COLORES = {"aero": "#1d4ed8", "solar": "#b45309", "pot": "#7c3aed", "alimentos": "#be123c", "regional": "#047857"}
-_ORDEN_CATS = ["aero", "solar", "pot", "alimentos", "regional"]
+COLORES = {"aero": "#1d4ed8", "solar": "#b45309", "pot": "#7c3aed", "gas": "#0e7490", "alimentos": "#be123c", "regional": "#047857"}
+_ORDEN_CATS = ["aero", "solar", "pot", "gas", "alimentos", "regional"]
 
 
 def _cuenta(procesos: list[dict]) -> str:
@@ -1150,7 +1206,8 @@ def formatear_resumen_html(procesos: list[dict], hoy: datetime.date, avisos: lis
         "(2) energ&iacute;a solar y alternativas en todo el pa&iacute;s, desde $500 millones; "
         "(3) entidades de Arauca (m&aacute;s de $150 millones) y de Casanare, Vichada, Guaviare, Guain&iacute;a y "
         "Boyac&aacute; (m&aacute;s de $450 millones); (4) suministro de alimentos en esos seis departamentos, "
-        "desde $100 millones; (5) planes de ordenamiento territorial en todo el pa&iacute;s, sin valor m&iacute;nimo. "
+        "desde $100 millones; (5) planes de ordenamiento territorial en todo el pa&iacute;s, sin valor m&iacute;nimo; "
+        "(6) interventor&iacute;as de obras de gas domiciliario en todo el pa&iacute;s, sin valor m&iacute;nimo. "
         "Fuente: datos abiertos de SECOP II y SECOP I. "
         "SECOP I no publica la fecha de cierre en datos abiertos y mantiene el estado &quot;Convocado&quot; "
         "hasta que adjudica: revisa el cronograma en el link. La etapa y la fecha de cierre son las "
@@ -1204,6 +1261,8 @@ def main():
         ("alimentos", "criterio 4 (alimentos) en SECOP I", obtener_alimentos_secop1),
         ("pot", "criterio 5 (ordenamiento territorial) en SECOP II", obtener_pot),
         ("pot", "criterio 5 (ordenamiento territorial) en SECOP I", obtener_pot_secop1),
+        ("gas", "criterio 6 (interventoría de gas domiciliario) en SECOP II", obtener_gas),
+        ("gas", "criterio 6 (interventoría de gas domiciliario) en SECOP I", obtener_gas_secop1),
     ]
     # Un proceso que cumple varios criterios se muestra UNA sola vez, con
     # todas sus etiquetas.

@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
 """
-Monitor de procesos SECOP II para Chronos Asociados
-=====================================================
+Monitor de procesos SECOP para Chronos Asociados
+==================================================
 
-Consulta el dataset abierto oficial "SECOP II - Procesos de Contratación"
-(Colombia Compra Eficiente, vía datos.gov.co / Socrata) y reporta los procesos
-VIGENTES que cumplan CUALQUIERA de estos tres criterios independientes:
+Consulta los datasets abiertos oficiales de Colombia Compra Eficiente (vía
+datos.gov.co / Socrata):
+  - "SECOP II - Procesos de Contratación" (p6dx-8zbt)
+  - "SECOP I - Procesos de Compra Pública" (f789-7hwg). Muchas gobernaciones
+    y alcaldías (p.ej. Vichada, Guaviare, Guainía, Cumaribo, Arauquita, Pore)
+    siguen publicando sus licitaciones en SECOP I.
+y reporta los procesos VIGENTES que cumplan CUALQUIERA de estos tres criterios
+independientes:
 
   1. AERONÁUTICA CIVIL — todos los procesos publicados por la Unidad
      Administrativa Especial de Aeronáutica Civil, identificada por su NIT
@@ -17,13 +22,29 @@ VIGENTES que cumplan CUALQUIERA de estos tres criterios independientes:
      biomasa, etc.). Se busca por palabras clave en el nombre y la descripción.
 
   3. ENTIDADES REGIONALES — todos los procesos, sin importar el objeto, de
-     las entidades de Arauca, Casanare, Vichada, Guaviare y Boyacá (alcaldías,
-     gobernaciones, descentralizadas y entidades nacionales con sede allí),
-     con valor superior a $350 millones en Arauca y a $450 millones en los
-     otros cuatro departamentos.
+     las entidades de Arauca, Casanare, Vichada, Guaviare, Guainía y Boyacá
+     (alcaldías, gobernaciones, descentralizadas y entidades nacionales con
+     sede allí), con valor superior a $150 millones en Arauca y a $450
+     millones en los otros cinco departamentos.
 
-"Vigente" significa: fecha límite de recepción aún no vencida Y el proceso no
-figura como adjudicado, cancelado, suspendido, desierto o terminado.
+  4. SUMINISTRO DE ALIMENTOS — procesos de alimentación escolar (PAE),
+     raciones, carnes, víveres, refrigerios y similares de las entidades de
+     esos mismos seis departamentos, desde VALOR_MINIMO_ALIMENTOS.
+
+  5. PLANES DE ORDENAMIENTO TERRITORIAL — formulación, revisión, ajuste o
+     actualización de POT, PBOT, EOT y similares, de CUALQUIER entidad del
+     país, desde VALOR_MINIMO_POT.
+
+Los criterios 2 a 5 se buscan en SECOP II y en SECOP I; Aerocivil solo publica
+en SECOP II.
+
+"Vigente" significa:
+  - SECOP II: fecha límite de recepción aún no vencida Y el proceso no figura
+    como adjudicado, cancelado, suspendido, desierto o terminado.
+  - SECOP I: estado "Convocado" (abierto hasta que se adjudica), cargado en los
+    últimos SECOP1_DIAS_CARGUE días y actualizado en los últimos
+    SECOP1_DIAS_ACTUALIZACION días. SECOP I no publica la fecha de cierre en
+    datos abiertos: hay que verla en el cronograma del link.
 
 Este script corre en un entorno con acceso normal a internet (GitHub Actions,
 tu computador, un servidor) — NO dentro del sandbox de Claude. En producción
@@ -57,22 +78,50 @@ from zoneinfo import ZoneInfo
 import requests
 
 DATASET_URL = "https://www.datos.gov.co/resource/p6dx-8zbt.json"
+DATASET_SECOP1_URL = "https://www.datos.gov.co/resource/f789-7hwg.json"
 URL_BUSQUEDA_SECOP = "https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index"
+URL_BUSQUEDA_SECOP1 = "https://www.contratos.gov.co/consultas/inicioConsulta.do"
+
+FUENTE_SECOP2 = "SECOP II"
+FUENTE_SECOP1 = "SECOP I"
+
+# SECOP I: un proceso "Convocado" se considera vigente si se cargó hace menos
+# de SECOP1_DIAS_CARGUE días y la entidad lo actualizó hace menos de
+# SECOP1_DIAS_ACTUALIZACION días (así se descartan convocatorias abandonadas).
+SECOP1_DIAS_CARGUE = 120
+SECOP1_DIAS_ACTUALIZACION = 45
+# Modalidades de SECOP I que NO son convocatorias abiertas a cualquier oferente.
+SECOP1_MODALIDADES_EXCLUIDAS = ("DIRECTA", "CONVENIOS", "REGIMEN ESPECIAL", "REGIMEN ESPECIAL")
 
 # Etiquetas que espera la app de Base44 (no cambiar el texto).
 CAT_AEROCIVIL = "Aeronáutica Civil"
 CAT_SOLAR = "Energía Solar Fotovoltaica"
 
 CAT_REGIONAL = "Entidades Regionales"
+CAT_ALIMENTOS = "Suministro de Alimentos"
+CAT_POT = "Ordenamiento Territorial"
+
+# Criterio 4: alimentos, solo en los departamentos de VALOR_MINIMO_REGIONAL.
+VALOR_MINIMO_ALIMENTOS = 100_000_000
+# Criterio 5: planes de ordenamiento territorial, todo el país. 0 = sin mínimo.
+VALOR_MINIMO_POT = 0
+
+PREFILTRO_ALIMENTOS = [
+    "%ALIMENT%", "%RACION%", "%RACIÓN%", "%CARNE%", "%CARNIC%", "%CÁRNIC%",
+    "%VIVERES%", "%VÍVERES%", "%ABARROTE%", "%REFRIGERIO%", "%FRUVER%",
+    "%LACTEO%", "%LÁCTEO%", "%PAE%", "%POLLO%", "%PESCADO%", "%CANASTA%",
+]
+PREFILTRO_POT = ["%ORDENAMIENTO%", "%PBOT%", "% POT %", "%(POT)%", "% EOT %", "%(EOT)%"]
 
 # Criterio 3: entidades regionales. Valor MÍNIMO EXCLUSIVO por departamento
 # (el proceso debe valer MÁS que esta cifra). Para agregar un departamento,
 # añade una línea aquí.
 VALOR_MINIMO_REGIONAL = {
-    "Arauca": 350_000_000,
+    "Arauca": 150_000_000,
     "Casanare": 450_000_000,
     "Vichada": 450_000_000,
     "Guaviare": 450_000_000,
+    "Guainía": 450_000_000,
     "Boyacá": 450_000_000,
 }
 
@@ -118,8 +167,9 @@ ENTIDADES_EXTRA = {
 # NIT nacionales compartidos por todas las regionales del país: solo cuentan
 # si el NOMBRE de la entidad menciona el departamento.
 ENTIDADES_EXTRA_NIT_NACIONAL = {
-    "899999067": ["Arauca", "Casanare", "Vichada", "Guaviare", "Boyacá"],  # Contraloría General - gerencias departamentales
+    "899999067": ["Arauca", "Casanare", "Vichada", "Guaviare", "Guainía", "Boyacá"],  # Contraloría General - gerencias departamentales
     "899999069": ["Guaviare"],  # ICA - seccional Guaviare
+    "830115226": ["Guainía"],  # Ministerio del Trabajo - Dirección Territorial Guainía
 }
 
 # ---------------------------------------------------------------------------
@@ -198,7 +248,7 @@ _CONTEXTO_TERRENO = ("LOTE", "TERRENO", "PREDIO", "INMUEBLE", "FINCA", "URBANIZ"
 # Departamentos de interés, en el orden en que se muestran en el correo
 # (Arauca primero). Los demás departamentos salen después, en orden alfabético.
 DEPARTAMENTOS_PRIORITARIOS = [
-    "Arauca", "Casanare", "Vichada", "Guaviare", "Boyacá", "Guainía", "Meta",
+    "Arauca", "Casanare", "Vichada", "Guaviare", "Guainía", "Boyacá", "Meta",
     "Santander", "Norte de Santander", "Cundinamarca",
 ]
 
@@ -220,7 +270,7 @@ MUNICIPIOS_POR_DEPARTAMENTO = {
         "Orocué", "Aguazul", "Tauramena",
     ],
     "Guaviare": ["Guaviare", "San José del Guaviare", "Jorge Enrique González", "El Retorno"],
-    "Guainía": ["Guainía", "Inírida", "César Gaviria Trujillo"],
+    "Guainía": ["Guainía", "Inírida", "Puerto Inírida", "César Gaviria Trujillo", "Barrancominas", "Barranco Minas"],
     "Meta": [
         "Departamento del Meta", "(Meta)", "Villavicencio", "Aeropuerto Vanguardia", "San Martín de los Llanos",
         "Aeropuerto San Martín", "La Macarena", "Puerto Gaitán", "Mapiripán", "Puerto López",
@@ -301,6 +351,8 @@ def objeto_completo(p: dict) -> str:
 
 def etapa(p: dict) -> str:
     """Etapa del proceso al momento del reporte: fase + estado del procedimiento."""
+    if p.get("_fuente") == FUENTE_SECOP1:
+        return "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)"
     fase = (p.get("fase") or "").strip()
     estado = (p.get("estado_del_procedimiento") or "").strip()
     if fase and estado and _norm(estado) != _norm(fase):
@@ -347,11 +399,11 @@ LIMITE_PAGINA = 500
 MAX_PAGINAS = 6
 
 
-def _get_json(params: dict) -> list[dict]:
+def _get_json(params: dict, url: str = DATASET_URL) -> list[dict]:
     ultimo = None
     for intento in range(3):
         try:
-            resp = requests.get(DATASET_URL, params=params, timeout=60)
+            resp = requests.get(url, params=params, timeout=60)
             resp.raise_for_status()
             return resp.json()
         except requests.RequestException as e:
@@ -360,7 +412,11 @@ def _get_json(params: dict) -> list[dict]:
     raise ultimo
 
 
-def _consultar(where: str) -> list[dict]:
+def _consultar(
+    where: str,
+    url: str = DATASET_URL,
+    orden: str = "fecha_de_recepcion_de ASC, id_del_proceso ASC",
+) -> list[dict]:
     """Trae TODAS las páginas (no se corta en 500). No usa $select a propósito:
     así los campos de estado llegan completos y un nombre de columna incorrecto
     no rompe la consulta."""
@@ -368,11 +424,11 @@ def _consultar(where: str) -> list[dict]:
     for pagina in range(MAX_PAGINAS):
         params = {
             "$where": where,
-            "$order": "fecha_de_recepcion_de ASC, id_del_proceso ASC",
+            "$order": orden,
             "$limit": str(LIMITE_PAGINA),
             "$offset": str(pagina * LIMITE_PAGINA),
         }
-        lote = _get_json(params)
+        lote = _get_json(params, url)
         filas.extend(lote)
         if len(lote) < LIMITE_PAGINA:
             break
@@ -416,6 +472,218 @@ def where_regional(hoy: datetime.date) -> str:
         f"AND precio_base > {min(VALOR_MINIMO_REGIONAL.values())} "
         f"AND fecha_de_recepcion_de >= '{_fecha_iso(hoy)}'"
     )
+
+
+# --- SECOP I ---------------------------------------------------------------
+
+def _where_secop1_base(hoy: datetime.date) -> str:
+    cargue = hoy - datetime.timedelta(days=SECOP1_DIAS_CARGUE)
+    actualizacion = hoy - datetime.timedelta(days=SECOP1_DIAS_ACTUALIZACION)
+    return (
+        "estado_del_proceso = 'Convocado' "
+        f"AND fecha_de_cargue_en_el_secop >= '{_fecha_iso(cargue)}' "
+        f"AND ultima_actualizacion >= '{_fecha_iso(actualizacion)}'"
+    )
+
+
+def where_regional_secop1(hoy: datetime.date) -> str:
+    return (
+        f"departamento_entidad in ({_sql_lista(VALOR_MINIMO_REGIONAL)}) "
+        f"AND cuantia_proceso > {min(VALOR_MINIMO_REGIONAL.values())} "
+        f"AND {_where_secop1_base(hoy)}"
+    )
+
+
+def where_solar_secop1(hoy: datetime.date) -> str:
+    ors = " OR ".join(f"upper(detalle_del_objeto_a_contratar) like '{pat}'" for pat in PREFILTRO_SOLAR)
+    return f"( {ors} ) AND cuantia_proceso >= {VALOR_MINIMO_SOLAR} AND {_where_secop1_base(hoy)}"
+
+
+_ORDEN_SECOP1 = "fecha_de_cargue_en_el_secop DESC, numero_de_constancia ASC"
+_RE_PREFIJO_DEPTO = re.compile(r"^\s*[^-]{3,40}?\s-\s+")
+
+
+def normalizar_secop1(r: dict) -> dict:
+    """Convierte un registro de SECOP I al formato de SECOP II que usa el resto
+    del script. SECOP I no publica fecha de cierre en datos abiertos."""
+    nombre = " ".join((r.get("nombre_entidad") or "").split())
+    nombre_corto = _RE_PREFIJO_DEPTO.sub("", nombre) or nombre  # "GUAVIARE - GOBERNACIÓN" -> "GOBERNACIÓN"
+    depto = (r.get("departamento_entidad") or "").strip()
+    if _norm(depto) not in _norm(nombre_corto):
+        nombre_corto = f"{nombre_corto} ({depto})" if depto else nombre_corto
+    nivel = _norm(r.get("nivel_entidad") or r.get("orden_entidad"))
+    return {
+        "_fuente": FUENTE_SECOP1,
+        "entidad": nombre_corto,
+        "nit_entidad": re.sub(r"\D", "", (r.get("nit_de_la_entidad") or "").split("-")[0]),
+        "departamento_entidad": depto,
+        "ciudad_entidad": (r.get("municipio_entidad") or "").strip(),
+        "ordenentidad": "Nacional" if nivel.startswith("NACIONAL") else "Territorial",
+        "referencia_del_proceso": (r.get("numero_de_proceso") or "").strip(),
+        "id_del_proceso": (r.get("numero_de_constancia") or "").strip(),
+        "nombre_del_procedimiento": "",
+        # SECOP I trae las tildes como minúsculas sueltas ("CONSTRUCCIoN"): se pasa a mayúsculas.
+        "descripci_n_del_procedimiento": " ".join((r.get("detalle_del_objeto_a_contratar") or "").split()).upper(),
+        "precio_base": r.get("cuantia_proceso") or "0",
+        "modalidad_de_contratacion": (r.get("modalidad_de_contratacion") or "").strip(),
+        "fase": "Convocado",
+        "estado_del_procedimiento": (r.get("estado_del_proceso") or "").strip(),
+        "fecha_de_recepcion_de": None,
+        "fecha_de_publicacion_del": r.get("fecha_de_cargue_en_el_secop"),
+        "urlproceso": r.get("ruta_proceso_en_secop_i"),
+    }
+
+
+def esta_vigente_secop1(p: dict) -> bool:
+    if _norm(p.get("estado_del_procedimiento")).strip() != "CONVOCADO":
+        return False
+    modalidad = _norm(p.get("modalidad_de_contratacion"))
+    return not any(x in modalidad for x in SECOP1_MODALIDADES_EXCLUIDAS)
+
+
+def obtener_regional_secop1(hoy: datetime.date) -> list[dict]:
+    resultado = []
+    for r in _consultar(where_regional_secop1(hoy), DATASET_SECOP1_URL, _ORDEN_SECOP1):
+        p = normalizar_secop1(r)
+        depto = departamento_regional(p)
+        if depto and esta_vigente_secop1(p) and _valor(p) > VALOR_MINIMO_REGIONAL[depto]:
+            p["_depto"] = depto
+            resultado.append(p)
+    return resultado
+
+
+def obtener_solar_secop1(hoy: datetime.date) -> list[dict]:
+    resultado = []
+    for r in _consultar(where_solar_secop1(hoy), DATASET_SECOP1_URL, _ORDEN_SECOP1):
+        p = normalizar_secop1(r)
+        if coincide_solar(_texto_proceso(p)) and esta_vigente_secop1(p) and _valor(p) >= VALOR_MINIMO_SOLAR:
+            resultado.append(p)
+    return resultado
+
+
+# --- Criterios temáticos: alimentos (6 departamentos) y POT (todo el país) ---
+
+def _or_like(campos, patrones) -> str:
+    return " OR ".join(f"upper({c}) like '{p}'" for c in campos for p in patrones)
+
+
+_CAMPOS2 = ("nombre_del_procedimiento", "descripci_n_del_procedimiento")
+_CAMPOS1 = ("detalle_del_objeto_a_contratar",)
+
+
+def _where_geo_regional2() -> str:
+    nits = list(ENTIDADES_EXTRA) + list(ENTIDADES_EXTRA_NIT_NACIONAL)
+    return (
+        f"( departamento_entidad in ({_sql_lista(VALOR_MINIMO_REGIONAL)}) "
+        f"OR nit_entidad in ({_sql_lista(nits)}) )"
+    )
+
+
+def where_alimentos(hoy: datetime.date) -> str:
+    return (
+        f"( {_or_like(_CAMPOS2, PREFILTRO_ALIMENTOS)} ) AND {_where_geo_regional2()} "
+        f"AND precio_base >= {VALOR_MINIMO_ALIMENTOS} AND fecha_de_recepcion_de >= '{_fecha_iso(hoy)}'"
+    )
+
+
+def where_alimentos_secop1(hoy: datetime.date) -> str:
+    return (
+        f"( {_or_like(_CAMPOS1, PREFILTRO_ALIMENTOS)} ) "
+        f"AND departamento_entidad in ({_sql_lista(VALOR_MINIMO_REGIONAL)}) "
+        f"AND cuantia_proceso >= {VALOR_MINIMO_ALIMENTOS} AND {_where_secop1_base(hoy)}"
+    )
+
+
+def where_pot(hoy: datetime.date) -> str:
+    w = f"( {_or_like(_CAMPOS2, PREFILTRO_POT)} ) AND fecha_de_recepcion_de >= '{_fecha_iso(hoy)}'"
+    return w + (f" AND precio_base >= {VALOR_MINIMO_POT}" if VALOR_MINIMO_POT else "")
+
+
+def where_pot_secop1(hoy: datetime.date) -> str:
+    w = f"( {_or_like(_CAMPOS1, PREFILTRO_POT)} ) AND {_where_secop1_base(hoy)}"
+    return w + (f" AND cuantia_proceso >= {VALOR_MINIMO_POT}" if VALOR_MINIMO_POT else "")
+
+
+# Alimentos: términos inequívocos, y "ALIMENTACIÓN" solo si no es eléctrica
+# ni de datos ("alimentación eléctrica", "alimentar la base de datos").
+_RE_ALIMENTOS = re.compile(
+    r"\b(?:ALIMENTOS?|ALIMENTARI[OA]S?|RACION(?:ES)?|CARNES?|CARNIC[OA]S?|VIVERES|ABARROTES|"
+    r"REFRIGERIOS?|FRUVER|LACTEOS?|PAE|POLLOS?|PESCADOS?|CANASTAS?\s+(?:FAMILIAR|BASICA)\w*)\b"
+)
+_RE_ALIMENTACION_NO = re.compile(
+    r"ALIMENTADOR\w*|FUENTES?\s+DE\s+ALIMENTACION|ALIMENTACION\s+(?:ELECTRICA|DE\s+ENERGIA|ININTERRUMPID\w*|"
+    r"AC\b|DC\b|(?:DE|DEL|AL)\s+(?:LA\s+|LOS\s+|LAS\s+)?(?:BASES?|SISTEMAS?|PLATAFORMAS?|INFORMACION|DATOS|"
+    r"APLICATIVOS?|SOFTWARE|SECOP|SIGEP|SIRECI|CHIP|SIA|SUIT|RED|REDES|CIRCUITOS?|TABLEROS?))"
+)
+
+
+def coincide_alimentos(texto_norm: str) -> bool:
+    if _RE_ALIMENTOS.search(texto_norm):
+        return True
+    limpio = _RE_ALIMENTACION_NO.sub(" ", texto_norm)
+    return bool(re.search(r"\bALIMENTACION\b", limpio))
+
+
+# POT: el plan debe ser el OBJETO del contrato (verbo de formulación cerca),
+# o aparecer al comienzo del objeto. Así no entra una obra que solo dice
+# "de acuerdo con el POT".
+_POT_NOMBRE = (
+    r"(?:PLAN(?:ES)?\s+(?:BASICOS?\s+)?DE\s+ORDENAMIENTO|ESQUEMAS?\s+(?:BASICOS?\s+)?DE\s+ORDENAMIENTO|"
+    r"ORDENAMIENTO\s+TERRITORIAL|P\.?B\.?O\.?T\b|E\.?O\.?T\b|\bPOT\b|\bPOD\b|DETERMINANTES\s+AMBIENTALES)"
+)
+_POT_ACCION = (
+    r"(?:FORMULA\w*|REVISION|REVISAR|AJUSTE|AJUSTAR|ACTUALIZA\w*|ELABORA\w*|MODIFICA\w*|ESTRUCTURA\w*|"
+    r"DIAGNOSTICO|EXPEDIENTE|IMPLEMENTA\w*|SEGUIMIENTO|ESTUDIOS?|INSUMOS|CONSULTORIA|ADOPCION|"
+    r"COMPILACION|CONCERTACION|SOCIALIZA\w*|REFORMULA\w*|INTERVENTORIA|APOYO\s+A\s+LA\s+SUPERVISION)"
+)
+_RE_POT_ACCION = re.compile(rf"\b{_POT_ACCION}\W+(?:\w+\W+){{0,10}}?{_POT_NOMBRE}")
+_RE_POT_NOMBRE = re.compile(_POT_NOMBRE)
+
+
+def coincide_pot(texto_norm: str) -> bool:
+    if _RE_POT_ACCION.search(texto_norm):
+        return True
+    # El objeto EMPIEZA con el nombre del plan (p.ej. "PLAN DE ORDENAMIENTO ... FORMULACIÓN").
+    m = _RE_POT_NOMBRE.search(texto_norm)
+    return bool(m and m.start() < 40)
+
+
+def obtener_alimentos(hoy: datetime.date) -> list[dict]:
+    resultado = []
+    for p in _consultar(where_alimentos(hoy)):
+        depto = departamento_regional(p)
+        if depto and coincide_alimentos(_texto_proceso(p)) and esta_vigente(p, hoy) and _valor(p) >= VALOR_MINIMO_ALIMENTOS:
+            p["_depto"] = depto
+            resultado.append(p)
+    return resultado
+
+
+def obtener_alimentos_secop1(hoy: datetime.date) -> list[dict]:
+    resultado = []
+    for r in _consultar(where_alimentos_secop1(hoy), DATASET_SECOP1_URL, _ORDEN_SECOP1):
+        p = normalizar_secop1(r)
+        depto = departamento_regional(p)
+        if (depto and coincide_alimentos(_texto_proceso(p)) and esta_vigente_secop1(p)
+                and _valor(p) >= VALOR_MINIMO_ALIMENTOS):
+            p["_depto"] = depto
+            resultado.append(p)
+    return resultado
+
+
+def obtener_pot(hoy: datetime.date) -> list[dict]:
+    return [
+        p for p in _consultar(where_pot(hoy))
+        if coincide_pot(_texto_proceso(p)) and esta_vigente(p, hoy) and _valor(p) >= VALOR_MINIMO_POT
+    ]
+
+
+def obtener_pot_secop1(hoy: datetime.date) -> list[dict]:
+    resultado = []
+    for r in _consultar(where_pot_secop1(hoy), DATASET_SECOP1_URL, _ORDEN_SECOP1):
+        p = normalizar_secop1(r)
+        if coincide_pot(_texto_proceso(p)) and esta_vigente_secop1(p) and _valor(p) >= VALOR_MINIMO_POT:
+            resultado.append(p)
+    return resultado
 
 
 # ---------------------------------------------------------------------------
@@ -659,6 +927,10 @@ def _categoria_base44(p: dict) -> str:
         return CAT_AEROCIVIL
     if "solar" in cats:
         return CAT_SOLAR
+    if "pot" in cats:
+        return CAT_POT
+    if "alimentos" in cats:
+        return CAT_ALIMENTOS
     return CAT_REGIONAL
 
 
@@ -671,19 +943,23 @@ def a_registro_base44(p: dict) -> dict:
         "objeto": objeto_completo(p),
         "valor": _valor(p),
         "fecha_limite": (p.get("fecha_de_recepcion_de") or "")[:10] or None,
-        "link": _url_proceso(p) or URL_BUSQUEDA_SECOP,
+        "link": _url_proceso(p) or _url_busqueda(p),
         "region": clasificar_departamento(p),
         "categoria": _categoria_base44(p),
         "estado": "Abierto",
         "modalidad": _modalidad(p),
         "etapa": etapa(p),
         "id_secop": p.get("id_del_proceso") or "",
+        "fuente": _fuente(p),
     }
 
 
-ETIQUETAS = {"aero": "Aerocivil", "solar": "Solar / energías", "regional": "Entidad regional"}
-COLORES = {"aero": "#1d4ed8", "solar": "#b45309", "regional": "#047857"}
-_ORDEN_CATS = ["aero", "solar", "regional"]
+ETIQUETAS = {
+    "aero": "Aerocivil", "solar": "Solar / energías", "pot": "Ordenamiento territorial",
+    "alimentos": "Alimentos", "regional": "Entidad regional",
+}
+COLORES = {"aero": "#1d4ed8", "solar": "#b45309", "pot": "#7c3aed", "alimentos": "#be123c", "regional": "#047857"}
+_ORDEN_CATS = ["aero", "solar", "pot", "alimentos", "regional"]
 
 
 def _cuenta(procesos: list[dict]) -> str:
@@ -700,6 +976,25 @@ def _fecha_larga(fecha: str) -> str:
     except ValueError:
         return fecha or "No informada"
     return f"{d.day:02d}/{d.month:02d}/{d.year}"
+
+
+def _fuente(p: dict) -> str:
+    return p.get("_fuente") or FUENTE_SECOP2
+
+
+def _texto_cierre(p: dict, hoy: datetime.date) -> str:
+    """Fecha de cierre legible. SECOP I no la publica en datos abiertos."""
+    if _fuente(p) == FUENTE_SECOP1:
+        pub = (p.get("fecha_de_publicacion_del") or "")[:10]
+        return "No publicada en SECOP I: ver cronograma en el link" + (
+            f" (publicado el {_fecha_larga(pub)})" if pub else ""
+        )
+    fecha, dias = _dias_restantes(p, hoy)
+    return f"{_fecha_larga(fecha)} (faltan {dias if dias is not None else '?'} días)"
+
+
+def _url_busqueda(p: dict) -> str:
+    return URL_BUSQUEDA_SECOP1 if _fuente(p) == FUENTE_SECOP1 else URL_BUSQUEDA_SECOP
 
 
 def _ubicacion(p: dict) -> str:
@@ -727,7 +1022,6 @@ def formatear_resumen(procesos: list[dict], hoy: datetime.date, avisos: list[str
         lineas.append(f"{depto.upper()} ({len(items)} procesos)")
         lineas.append("=" * 70)
         for i, p in enumerate(items, 1):
-            fecha, dias = _dias_restantes(p, hoy)
             ubic = _ubicacion(p)
             criterios = ", ".join(ETIQUETAS[c] for c in _ORDEN_CATS if c in (p.get("_cats") or []))
             lineas.append(
@@ -737,9 +1031,9 @@ def formatear_resumen(procesos: list[dict], hoy: datetime.date, avisos: list[str
                 f"   Valor: {_fmt_cop(_valor(p))}\n"
                 f"   Modalidad de selección: {_modalidad(p)}\n"
                 f"   Etapa al momento del reporte: {etapa(p)}\n"
-                f"   Fecha de cierre: {_fecha_larga(fecha)} (faltan {dias if dias is not None else '?'} días)\n"
-                f"   Link: {_url_proceso(p) or 'Sin enlace directo; buscar el número en ' + URL_BUSQUEDA_SECOP}\n"
-                f"   Criterio: {criterios}"
+                f"   Fecha de cierre: {_texto_cierre(p, hoy)}\n"
+                f"   Link: {_url_proceso(p) or 'Sin enlace directo; buscar el número en ' + _url_busqueda(p)}\n"
+                f"   Fuente: {_fuente(p)} · Criterio: {criterios}"
             )
     return "\n".join(lineas)
 
@@ -808,16 +1102,33 @@ def formatear_resumen_html(procesos: list[dict], hoy: datetime.date, avisos: lis
             ubic = _ubicacion(p)
             urgente = dias is not None and dias <= 5
             st_dias = "color:#b91c1c;font-weight:bold;" if urgente else gris
-            badges = "".join(
+            if _fuente(p) == FUENTE_SECOP1:
+                pub = (p.get("fecha_de_publicacion_del") or "")[:10]
+                celda_cierre = (
+                    "<span style='color:#92400e;'>No publicada en SECOP I</span>"
+                    f"<br><span style='{gris}font-size:11px;'>ver cronograma en el link"
+                    + (f"<br>publicado el {e(_fecha_larga(pub))}" if pub else "")
+                    + "</span>"
+                )
+            else:
+                celda_cierre = (
+                    f"{e(_fecha_larga(fecha))}"
+                    f"<br><span style='{st_dias}'>faltan {dias if dias is not None else '?'} d&iacute;as</span>"
+                )
+            badge_fuente = (
+                f"<span style='background:#e5e7eb;color:#111827;font-size:11px;padding:1px 6px;"
+                f"border-radius:3px;margin-right:3px;'>{e(_fuente(p))}</span>"
+            )
+            badges = badge_fuente + "".join(
                 f"<span style='background:{COLORES[c]};color:#ffffff;font-size:11px;"
                 f"padding:1px 6px;border-radius:3px;margin-right:3px;'>{e(ETIQUETAS[c])}</span>"
                 for c in _ORDEN_CATS if c in (p.get("_cats") or [])
             )
             url = _url_proceso(p)
             enlace = (
-                f"<a href='{e(url, quote=True)}'>Abrir en SECOP</a>"
+                f"<a href='{e(url, quote=True)}'>Abrir en {e(_fuente(p))}</a>"
                 if url
-                else f"<a href='{e(URL_BUSQUEDA_SECOP, quote=True)}'>Buscar en SECOP</a>"
+                else f"<a href='{e(_url_busqueda(p), quote=True)}'>Buscar en {e(_fuente(p))}</a>"
                 f"<br><span style='{gris}font-size:11px;'>sin enlace directo: buscar por el n&uacute;mero</span>"
             )
             partes.append(
@@ -829,8 +1140,7 @@ def formatear_resumen_html(procesos: list[dict], hoy: datetime.date, avisos: lis
                 f"<td style='{st_td}white-space:nowrap;text-align:right;'>{e(_fmt_cop(_valor(p)))}</td>"
                 f"<td style='{st_td}'>{e(_modalidad(p))}</td>"
                 f"<td style='{st_td}'>{e(etapa(p))}</td>"
-                f"<td style='{st_td}white-space:nowrap;'>{e(_fecha_larga(fecha))}"
-                f"<br><span style='{st_dias}'>faltan {dias if dias is not None else '?'} d&iacute;as</span></td>"
+                f"<td style='{st_td}'>{celda_cierre}</td>"
                 f"<td style='{st_td}'>{enlace}</td>"
                 "</tr>"
             )
@@ -838,8 +1148,12 @@ def formatear_resumen_html(procesos: list[dict], hoy: datetime.date, avisos: lis
     partes.append(
         f"<p style='{gris}font-size:12px;'>Criterios: (1) Aeron&aacute;utica Civil, todos los procesos; "
         "(2) energ&iacute;a solar y alternativas en todo el pa&iacute;s, desde $500 millones; "
-        "(3) entidades de Arauca (m&aacute;s de $350 millones) y de Casanare, Vichada, Guaviare y Boyac&aacute; "
-        "(m&aacute;s de $450 millones). Fuente: datos abiertos SECOP II. La etapa y la fecha de cierre son las "
+        "(3) entidades de Arauca (m&aacute;s de $150 millones) y de Casanare, Vichada, Guaviare, Guain&iacute;a y "
+        "Boyac&aacute; (m&aacute;s de $450 millones); (4) suministro de alimentos en esos seis departamentos, "
+        "desde $100 millones; (5) planes de ordenamiento territorial en todo el pa&iacute;s, sin valor m&iacute;nimo. "
+        "Fuente: datos abiertos de SECOP II y SECOP I. "
+        "SECOP I no publica la fecha de cierre en datos abiertos y mantiene el estado &quot;Convocado&quot; "
+        "hasta que adjudica: revisa el cronograma en el link. La etapa y la fecha de cierre son las "
         "registradas al momento del reporte; conf&iacute;rmalas en el link de cada proceso.</p>"
     )
     partes.append("</body></html>")
@@ -882,8 +1196,14 @@ def main():
     avisos: list[str] = []
     criterios = [
         ("aero", "criterio 1 (Aerocivil)", obtener_aerocivil),
-        ("solar", "criterio 2 (energía solar/alternativas)", obtener_solar),
-        ("regional", "criterio 3 (entidades regionales)", obtener_regional),
+        ("solar", "criterio 2 (energía solar/alternativas) en SECOP II", obtener_solar),
+        ("solar", "criterio 2 (energía solar/alternativas) en SECOP I", obtener_solar_secop1),
+        ("regional", "criterio 3 (entidades regionales) en SECOP II", obtener_regional),
+        ("regional", "criterio 3 (entidades regionales) en SECOP I", obtener_regional_secop1),
+        ("alimentos", "criterio 4 (alimentos) en SECOP II", obtener_alimentos),
+        ("alimentos", "criterio 4 (alimentos) en SECOP I", obtener_alimentos_secop1),
+        ("pot", "criterio 5 (ordenamiento territorial) en SECOP II", obtener_pot),
+        ("pot", "criterio 5 (ordenamiento territorial) en SECOP I", obtener_pot_secop1),
     ]
     # Un proceso que cumple varios criterios se muestra UNA sola vez, con
     # todas sus etiquetas.

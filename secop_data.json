@@ -1,6 +1,6 @@
 {
   "generado": "2026-12-29",
-  "total": 47,
+  "total": 89,
   "procesos": [
     {
       "numero_proceso": "SU-02-IN-013-2026",
@@ -14,7 +14,8 @@
       "estado": "Abierto",
       "modalidad": "Selección abreviada subasta inversa",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11531954"
+      "id_secop": "CO1.REQ.11531954",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "SIP - FRL - SGDS - 046 - 2026",
@@ -28,7 +29,8 @@
       "estado": "Abierto",
       "modalidad": "Selección abreviada subasta inversa",
       "etapa": "Presentación de oferta (estado: Publicado)",
-      "id_secop": "CO1.REQ.11542046"
+      "id_secop": "CO1.REQ.11542046",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "LP - FRL - SPI - 002 - 2026",
@@ -42,7 +44,8 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
       "etapa": "Fase de Selección (Presentación de ofertas) (estado: Publicado)",
-      "id_secop": "CO1.REQ.11540087"
+      "id_secop": "CO1.REQ.11540087",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "SIP - SVNA - SGGM - 338 - 2026",
@@ -52,11 +55,12 @@
       "fecha_limite": "2027-01-05",
       "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11387382",
       "region": "Arauca",
-      "categoria": "Entidades Regionales",
+      "categoria": "Suministro de Alimentos",
       "estado": "Abierto",
       "modalidad": "Selección abreviada subasta inversa",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11535769"
+      "id_secop": "CO1.REQ.11535769",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "CM-06-IN-013-2026",
@@ -70,7 +74,8 @@
       "estado": "Abierto",
       "modalidad": "Concurso de méritos abierto",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11542835"
+      "id_secop": "CO1.REQ.11542835",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "CM-06-IN-009-2026",
@@ -84,7 +89,8 @@
       "estado": "Abierto",
       "modalidad": "Concurso de méritos abierto",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11547132"
+      "id_secop": "CO1.REQ.11547132",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "CM-06-IN-008-2026",
@@ -98,7 +104,8 @@
       "estado": "Abierto",
       "modalidad": "Concurso de méritos abierto",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11547549"
+      "id_secop": "CO1.REQ.11547549",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "LO-08-IN-014-2026",
@@ -112,7 +119,8 @@
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11520025"
+      "id_secop": "CO1.REQ.11520025",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "LP-TA-008-2026",
@@ -126,7 +134,8 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11495721"
+      "id_secop": "CO1.REQ.11495721",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "XXXXXX",
@@ -140,7 +149,8 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública",
       "etapa": "Borrador",
-      "id_secop": "CO1.REQ.11519920"
+      "id_secop": "CO1.REQ.11519920",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "PN DEARA SA MC 001 2027",
@@ -154,7 +164,8 @@
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
       "etapa": "Borrador",
-      "id_secop": "CO1.REQ.11518005"
+      "id_secop": "CO1.REQ.11518005",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "LO-06-IN-007-2026",
@@ -168,7 +179,8 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
       "etapa": "Selección de ofertas (borrador) (estado: Publicado)",
-      "id_secop": "CO1.REQ.11520109"
+      "id_secop": "CO1.REQ.11520109",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "LO-06-IN-009-2026",
@@ -182,7 +194,8 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11520655"
+      "id_secop": "CO1.REQ.11520655",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "LO-06-IN-008-2026",
@@ -196,7 +209,68 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11520561"
+      "id_secop": "CO1.REQ.11520561",
+      "fuente": "SECOP II"
+    },
+    {
+      "numero_proceso": "SIP-OJ-061-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE ARAUQUITA (Arauca)",
+      "objeto": "IMPLEMENTACION DEL PROGRAMA DE ALIMENTACION ESCOLAR DE LAS INSTITUCIONES EDUCATIVAS DEL MUNICIPIO DE ARAUQUITA.",
+      "valor": 2160216000.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-9-512552",
+      "region": "Arauca",
+      "categoria": "Suministro de Alimentos",
+      "estado": "Abierto",
+      "modalidad": "Subasta",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-9-512552",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "SIP-PDA-004-2026",
+      "entidad": "CUMARE S.A. E.S.P - ARAUCA",
+      "objeto": "PRESTACION DE SERVICIOS PARA LA EJECUCION DEL PLAN DE GESTION SOCIAL DEL PDA 2026 DEL DEPARTAMENTO DE ARAUCA",
+      "valor": 300000000.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-9-512558",
+      "region": "Arauca",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Subasta",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-9-512558",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "LP-PDA-002-2026",
+      "entidad": "CUMARE S.A. E.S.P - ARAUCA",
+      "objeto": "CONSTRUCCION DE LAS REDES DE LOS SISTEMAS DE ACUEDUCTO Y ALCANTARILLADO EN EL MUNICIPIO DE SARAVENA; DEPARTAMENTO DE ARAUCA",
+      "valor": 680807050.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-21-55836",
+      "region": "Arauca",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación obra pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-21-55836",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "LI-OJ-018-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE ARAUQUITA (Arauca)",
+      "objeto": "REFORESTACION ESTRATEGICA PARA EL FORTALECIMIENTO DE LOS ECOSISTEMAS Y LA CONSERVACION DE LA BIODIVERSIDAD; MEDIANTE EL ESTABLECIMIENTO DE ESPECIES NATIVAS EN EL MUNICIPIO DE ARAUQUITA.",
+      "valor": 679462880.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-1-247035",
+      "region": "Arauca",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación Pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-1-247035",
+      "fuente": "SECOP I"
     },
     {
       "numero_proceso": "CAS-OAJ-LP-0008-2026",
@@ -206,11 +280,12 @@
       "fecha_limite": "2026-12-29",
       "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11379319",
       "region": "Casanare",
-      "categoria": "Entidades Regionales",
+      "categoria": "Suministro de Alimentos",
       "estado": "Abierto",
       "modalidad": "Licitación pública",
       "etapa": "Presentación de oferta (estado: Publicado)",
-      "id_secop": "CO1.REQ.11526842"
+      "id_secop": "CO1.REQ.11526842",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "MYCA-SED-LP-008-2026",
@@ -224,7 +299,8 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública",
       "etapa": "Presentación de oferta (estado: Publicado)",
-      "id_secop": "CO1.REQ.11547567"
+      "id_secop": "CO1.REQ.11547567",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "PZA-LP-008-2026",
@@ -238,7 +314,8 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
       "etapa": "Publicado",
-      "id_secop": "CO1.REQ.11517070"
+      "id_secop": "CO1.REQ.11517070",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "MYCA-SED-CMA-002-2026",
@@ -248,11 +325,12 @@
       "fecha_limite": "2027-01-12",
       "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11384027",
       "region": "Casanare",
-      "categoria": "Entidades Regionales",
+      "categoria": "Suministro de Alimentos",
       "estado": "Abierto",
       "modalidad": "Concurso de méritos abierto",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11531159"
+      "id_secop": "CO1.REQ.11531159",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "PN DECAS SA MC 002 2027",
@@ -266,7 +344,83 @@
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11525585"
+      "id_secop": "CO1.REQ.11525585",
+      "fuente": "SECOP II"
+    },
+    {
+      "numero_proceso": "2026-003-00",
+      "entidad": "PERSONERIA MUNICIPIO DE TRINIDAD - TRINIDAD (Casanare)",
+      "objeto": "SUMINISTRAR PAPELERIA; UTILES DE OFICINA Y ELEMENTOS DE ASEO PARA EL FUNCIONAMIENTO DE LA PERSONERIA MUNICIPAL DE TRINIDAD CASANARE; DE CONFORMIDAD CON LAS ESPECIFICACIONES TECNICAS Y CONDICIONES DEFINIDAS POR LA ENTIDAD.",
+      "valor": 1496176650.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-13-14873480",
+      "region": "Casanare",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Contratación Mínima Cuantía",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-13-14873480",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "MENOR CUANTÍA No. SLP-CAS-SAMC-023-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE SAN LUIS DE PALENQUE (Casanare)",
+      "objeto": "OPTIMIZACION DEL SISTEMA DE VIDEO VIGILANCIA CCTV PARA FORTALECIMIENTO DE LA SEGURIDAD Y LA CONVIVENCIA CIUDADANA EN EL MUNICIPIO DE SAN LUIS DE PALENQUE; FASE II",
+      "valor": 487284642.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-11-14859062",
+      "region": "Casanare",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Selección Abreviada de Menor Cuantía (Ley 1150 de 2007)",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-11-14859062",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "MENOR CUANTÍA No. SLP-CAS-SAMC-020-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE SAN LUIS DE PALENQUE (Casanare)",
+      "objeto": "CONSTRUCCION DE NUEVAS FUENTES DE CAPTACION SUBTERRANEA PARA EL ABASTECIMIENTO DE AGUA DEL ACUEDUCTO URBANO Y DEL ACUEDUCTO RURAL DE LA VEREDA SAN RAFAEL DE GUANAPALO DEL MUNICIPIO DE SAN LUIS DE PALENQUE; DEPARTAMENTO DE CASANARE",
+      "valor": 487818202.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-11-14856741",
+      "region": "Casanare",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Selección Abreviada de Menor Cuantía (Ley 1150 de 2007)",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-11-14856741",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "CHAMEZA-LP-135-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE CHAMEZA (Casanare)",
+      "objeto": "DESARROLLAR ACCIONES DE MEJORAMIENTO DE LAS CONDICIONES FISICAS DE AREAS DE ENSEÑANZA Y ESCENARIOS RECREODEPORTIVOS; PERTENECIENTES A SEDES EDUCATIVAS RURALES DEL MUNICIPIO DE CHAMEZA CASANARE",
+      "valor": 496522133.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-21-55772",
+      "region": "Casanare",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación obra pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-21-55772",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "CHAMEZA-LP-136-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE CHAMEZA (Casanare)",
+      "objeto": "CONSTRUCCION DEL RESTAURANTE ESCOLAR EN EL MARCO DE LA SEGUNDA ETAPA DE LA SEDE CENTRAL DE LA INSTITUCION EDUCATIVA JOSE ANTONIO GALAN EN EL MUNICIPIO DE CHAMEZA; DEPARTAMENTO DE CASANARE",
+      "valor": 1545703913.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-21-55783",
+      "region": "Casanare",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación obra pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-21-55783",
+      "fuente": "SECOP I"
     },
     {
       "numero_proceso": "PN DEVIC SA MC 001 2027",
@@ -280,7 +434,8 @@
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
       "etapa": "Publicado",
-      "id_secop": "CO1.REQ.11521022"
+      "id_secop": "CO1.REQ.11521022",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "057-ARC-CBNL05-2026",
@@ -294,7 +449,113 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11518751"
+      "id_secop": "CO1.REQ.11518751",
+      "fuente": "SECOP II"
+    },
+    {
+      "numero_proceso": "GV-SJ-LP-019 DE 2026",
+      "entidad": "GOBERNACIÓN (Vichada)",
+      "objeto": "APOYO EDUCATIVO COMPLEMENTARIO A ESTUDIANTES RESIDENTES EN SEDES EDUCATIVAS OFICIALES QUE PRESTAN EL SERVICIO DE RESIDENCIA ESCOLAR EN EL DEPARTAMENTO DEL VICHADA",
+      "valor": 4821871848.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-1-247056",
+      "region": "Vichada",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación Pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-1-247056",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "GV-SJ-LP-018 DE 2026",
+      "entidad": "GOBERNACIÓN (Vichada)",
+      "objeto": "PRESTACION DEL SERVICIO DE VIGILANCIA Y SEGURIDAD PRIVADA PARA LAS DIFERENTES INSTITUCIONES EDUCATIVAS OFICIALES DEL DEPARTAMENTO DE VICHADA",
+      "valor": 4617407670.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-1-247044",
+      "region": "Vichada",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación Pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-1-247044",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "GV-SJ-LP-017 DE 2026",
+      "entidad": "GOBERNACIÓN (Vichada)",
+      "objeto": "PRESTACION DE SERVICIOS DEL PROGRAMA DE ALIMENTACION ESCOLAR . PAE PARA ESTUDIANTES MATRICULADOS EN ESTABLECIMIENTOS EDUCATIVOS OFICIALES DE LOS MUNICIPIOS DE SANTA ROSALIA; CUMARIBO; PUERTO CARREÑO Y LA PRIMAVERA DEL DEPARTAMENTO DE VICHADA",
+      "valor": 18160999672.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-1-247046",
+      "region": "Vichada",
+      "categoria": "Suministro de Alimentos",
+      "estado": "Abierto",
+      "modalidad": "Licitación Pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-1-247046",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "GV-SJ-LP-016 DE 2026",
+      "entidad": "GOBERNACIÓN (Vichada)",
+      "objeto": "PRESTACION DE SERVICIOS DE ASEO; LIMPIEZA Y DESINFECCION SEDES EDUCATIVAS DEL DEPARTAMENTO DE VICHADA",
+      "valor": 4587254711.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-1-247026",
+      "region": "Vichada",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación Pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-1-247026",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "LP 003 - 2026",
+      "entidad": "COLEGIO SAGRADO CORAZÓN DE JESÚS - CUMARIBO (Vichada)",
+      "objeto": "SUMINISTRO DE DOTACION Y EQUIPOS PEDAGOGICOS; MATERIAL DIDACTICO; MUSICAL; ARTISTICO Y DEPORTIVO PARA LA IMPLEMENTACION DE LA FORMACION INTEGRAL Y PARA EL FORTALECIMIENTO DE AMBIENTES DE PREESCOLAR; CON DESTINO A LA SEDE PRINCIPAL Y SUBSEDES DE LA INSTITUCION EDUCATIVA SAGRADO CORAZON DE JESUS; CUMARIBO; VICHADA; CON CARGO A LOS RECURSOS ADICIONALES DE DESTINACION ESPECIFICA DEL SGP CALIDAD GRATUIDAD; DISTINTOS A LOS DE GRATUIDAD EDUCATIVA; DE CONFORMIDAD CON LA CIRCULAR 016 DE 2025 DEL MEN",
+      "valor": 1848438347.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-1-246955",
+      "region": "Vichada",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación Pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-1-246955",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "LP-019-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE CUMARIBO (Vichada)",
+      "objeto": "FORTALECIMIENTO INSTITUCIONAL AMBIENTAL Y SOCIAL PARA LA CONSTRUCCION DE SISTEMAS DIFERENCIALES DE ABASTECIMIENTO DE AGUA EN LAS COMUNIDADES INDIGENAS DE RAYA HOLANDA Y MANIARE DEL MUNICIPIO DE CUMARIBO DEPARTAMENTO DE VICHADA",
+      "valor": 574235570.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-1-246915",
+      "region": "Vichada",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación Pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-1-246915",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "LP-018-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE CUMARIBO (Vichada)",
+      "objeto": "OPTIMIZACION DE LOS ACUEDUCTOS DE LAS INSPECCIONES DE SANTA RITA Y PALMARITO DEL MUNICIPIO DE CUMARIBO - VICHADA",
+      "valor": 1224392139.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-21-55479",
+      "region": "Vichada",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación obra pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-21-55479",
+      "fuente": "SECOP I"
     },
     {
       "numero_proceso": "LP-001-2026",
@@ -308,7 +569,8 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
       "etapa": "Publicado",
-      "id_secop": "CO1.REQ.11520127"
+      "id_secop": "CO1.REQ.11520127",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "PN DEGUV SA MC 067 2026",
@@ -322,7 +584,143 @@
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
       "etapa": "En aprobación",
-      "id_secop": "CO1.REQ.11543860"
+      "id_secop": "CO1.REQ.11543860",
+      "fuente": "SECOP II"
+    },
+    {
+      "numero_proceso": "LP-002-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE CALAMAR (Guaviare)",
+      "objeto": "CONSTRUCCION DE PAVIMENTO EN CONCRETO RIGIDO EN VIAS URBANAS EN EL MUNICIPIO DE CALAMAR; GUAVIARE.",
+      "valor": 682494005.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-21-55419",
+      "region": "Guaviare",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación obra pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-21-55419",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "PN DEGUN SA MC 001 2027",
+      "entidad": "DEPARTAMENTO DE POLICIA GUAINIA - DEGUN",
+      "objeto": "MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE LAS INSTALACIONES ADSCRITAS AL DEPARTAMENTO DE POLICÍA GUAINIA, Y A LAS DEMÁS UNIDADES ESPECIALIZADAS DE SU JURISDICCIÓN, CON EJECUCIÓN POR TRACTO SUCESIVO, A PRECIOS UNITARIOS FIJOS SIN FÓRMULA DE REAJUSTE",
+      "valor": 637794000.0,
+      "fecha_limite": "2027-01-22",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11381783",
+      "region": "Guainía",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Selección Abreviada de Menor Cuantía",
+      "etapa": "Presentación de observaciones (estado: Publicado)",
+      "id_secop": "CO1.REQ.11528104",
+      "fuente": "SECOP II"
+    },
+    {
+      "numero_proceso": "SASI-SGDSM-005-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE INÍRIDA (Guainía)",
+      "objeto": "SUMINISTRO DE ALIMENTOS Y MENAJE DE COCINA PARA LOS INTERNOS DEL CENTRO DE REHABILITACION SOCIAL DEL MUNICIPIO DE INIRIDA",
+      "valor": 693033589.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-9-512782",
+      "region": "Guainía",
+      "categoria": "Suministro de Alimentos",
+      "estado": "Abierto",
+      "modalidad": "Subasta",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-9-512782",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "CMA-ESC-004-2026",
+      "entidad": "EMPRESA DE SERVICIOS PÚBLICOS DEL GUAINÍA ESCALAR S.A.S E.S.P",
+      "objeto": "INTERVENTORIA TECNICA; ADMINISTRATIVA; CONTABLE; FINANCIERA; JURIDICA Y AMBIENTAL PARA LA CONSTRUCCION DEL SISTEMA NO CONVENCIONAL DE ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA COMUNIDAD INDIGENA DE CACAHUAL EN EL AREA NO MUNICIPALIZADA DE CACAHUAL EN EL DEPARTAMENTO DEL GUAINIA Y CONSTRUCCION DEL SISTEMA NO CONVENCIONAL DE ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA COMUNIDAD INDIGENA DE SAN JUAN EN EL AREA NO MUNICIPALIZADA DE CACAHUAL EN EL DEPARTAMENTO DEL GUAINIA",
+      "valor": 841580113.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-15-14865502",
+      "region": "Guainía",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Concurso de Méritos Abierto",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-15-14865502",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "GG-SJC-LP-025-2026",
+      "entidad": "GOBERNACIÓN (Guainía)",
+      "objeto": "CONSTRUCCION DE LA CASA DE LA MUJER EN EL MUNICIPIO DE INIRIDA DEPARTAMENTO DEL GUAINIA",
+      "valor": 5629184068.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-1-247064",
+      "region": "Guainía",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación Pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-1-247064",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "GG-SJC-LP-013-2026",
+      "entidad": "GOBERNACIÓN (Guainía)",
+      "objeto": "CONSTRUCCION Y PAVIMENTO RIGIDO DE LAS VIAS INTERNAS EN EL RESGUARDO INDIGENA PAUJIL EN EL MUNICIPIO DE INIRIDA; GUAINIA - FASE III",
+      "valor": 2820773647.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-1-247066",
+      "region": "Guainía",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación Pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-1-247066",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "LP-ESC-002-2026",
+      "entidad": "EMPRESA DE SERVICIOS PÚBLICOS DEL GUAINÍA ESCALAR S.A.S E.S.P",
+      "objeto": "CONSTRUCCION DEL SISTEMA NO CONVENCIONAL DE ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA COMUNIDAD INDIGENA DE CACAHUAL EN EL AREA NO MUNICIPALIZADA DE CACAHUAL EN EL DEPARTAMENTO DEL GUAINIA Y CONSTRUCCION DEL SISTEMA NO CONVENCIONAL DE ABASTECIMIENTO DE AGUA PARA CONSUMO HUMANO EN LA COMUNIDAD INDIGENA DE SAN JUAN EN EL AREA NO MUNICIPALIZADA DE CACAHUAL EN EL DEPARTAMENTO DEL GUAINIA",
+      "valor": 12104869038.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-1-247061",
+      "region": "Guainía",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación Pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-1-247061",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "GG-SJC-LP-024-2026",
+      "entidad": "GOBERNACIÓN (Guainía)",
+      "objeto": "IMPLEMENTACION DEL PROGRAMA DE ALIMENTACION ESCOLAR (PAE) RURAL; EN EL DEPARTAMENTO DEL GUAINIA; VIGENCIA 2027.",
+      "valor": 14000159600.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-1-247030",
+      "region": "Guainía",
+      "categoria": "Suministro de Alimentos",
+      "estado": "Abierto",
+      "modalidad": "Licitación Pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-1-247030",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "GG-SJC-LP-021-2026",
+      "entidad": "GOBERNACIÓN (Guainía)",
+      "objeto": "SUMINISTRO DE LOS VIVERES; CARNES; HUEVOS; FRUTAS; ELEMENTOS DE ASEO; DOTACION DE COCINA; MENAJE DE COCINA; Y CARGAS DE GAS PARA ADELANTAR LAS ACCIONES EN EL MARCO DEL COMPONENTE SALUD Y NUTRICION EN LAS RESIDENCIAS ESCOLARES DEL DEPARTAMENTO DEL GUAINIA DURANTE LA VIGENCIA 2027.",
+      "valor": 15400213000.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-1-247031",
+      "region": "Guainía",
+      "categoria": "Suministro de Alimentos",
+      "estado": "Abierto",
+      "modalidad": "Licitación Pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-1-247031",
+      "fuente": "SECOP I"
     },
     {
       "numero_proceso": "LIC 004 DE 2026",
@@ -336,7 +734,8 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
       "etapa": "Fase de Selección (Presentación de ofertas) (estado: Publicado)",
-      "id_secop": "CO1.REQ.11524989"
+      "id_secop": "CO1.REQ.11524989",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "LIC-006-2026",
@@ -350,7 +749,8 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública",
       "etapa": "Presentación de oferta (estado: Publicado)",
-      "id_secop": "CO1.REQ.11545097"
+      "id_secop": "CO1.REQ.11545097",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "LP-MS-0142026",
@@ -360,11 +760,12 @@
       "fecha_limite": "2026-12-30",
       "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11382790",
       "region": "Boyacá",
-      "categoria": "Entidades Regionales",
+      "categoria": "Suministro de Alimentos",
       "estado": "Abierto",
       "modalidad": "Licitación pública",
       "etapa": "Presentación de oferta (estado: Publicado)",
-      "id_secop": "CO1.REQ.11530836"
+      "id_secop": "CO1.REQ.11530836",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "LP-GB-011-2026",
@@ -378,7 +779,8 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
       "etapa": "Fase de Selección (Presentación de ofertas) (estado: Publicado)",
-      "id_secop": "CO1.REQ.11542426"
+      "id_secop": "CO1.REQ.11542426",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "SAMC 02 2026",
@@ -392,7 +794,8 @@
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11526798"
+      "id_secop": "CO1.REQ.11526798",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "SA-SI-GB-021-2026",
@@ -406,7 +809,8 @@
       "estado": "Abierto",
       "modalidad": "Selección abreviada subasta inversa",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11522009"
+      "id_secop": "CO1.REQ.11522009",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "LIC 005 DE 2026",
@@ -416,11 +820,12 @@
       "fecha_limite": "2027-01-06",
       "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11345189",
       "region": "Boyacá",
-      "categoria": "Entidades Regionales",
+      "categoria": "Suministro de Alimentos",
       "estado": "Abierto",
       "modalidad": "Licitación pública",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11491471"
+      "id_secop": "CO1.REQ.11491471",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "LIC-007-2026",
@@ -430,11 +835,12 @@
       "fecha_limite": "2027-01-07",
       "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11353888",
       "region": "Boyacá",
-      "categoria": "Entidades Regionales",
+      "categoria": "Suministro de Alimentos",
       "estado": "Abierto",
       "modalidad": "Licitación pública",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11501608"
+      "id_secop": "CO1.REQ.11501608",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "AMG-SA-011-2026",
@@ -448,7 +854,8 @@
       "estado": "Abierto",
       "modalidad": "Selección abreviada subasta inversa",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11540320"
+      "id_secop": "CO1.REQ.11540320",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "L.P. 006 DE 2026",
@@ -462,7 +869,8 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11506806"
+      "id_secop": "CO1.REQ.11506806",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "C.M 004 DE 2026",
@@ -476,7 +884,8 @@
       "estado": "Abierto",
       "modalidad": "Concurso de méritos abierto",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11526014"
+      "id_secop": "CO1.REQ.11526014",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "SA-GB-024-2026",
@@ -490,7 +899,8 @@
       "estado": "Abierto",
       "modalidad": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11521820"
+      "id_secop": "CO1.REQ.11521820",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "SAMC-MS-0312026",
@@ -504,7 +914,8 @@
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
       "etapa": "Clarification submission (estado: Publicado)",
-      "id_secop": "CO1.REQ.11542826"
+      "id_secop": "CO1.REQ.11542826",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "SA-SI-GB-022-2026",
@@ -518,7 +929,8 @@
       "estado": "Abierto",
       "modalidad": "Selección abreviada subasta inversa",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11546410"
+      "id_secop": "CO1.REQ.11546410",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "MR-SAMC-013-2026",
@@ -532,7 +944,8 @@
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
       "etapa": "Clarification submission (estado: Publicado)",
-      "id_secop": "CO1.REQ.11547822"
+      "id_secop": "CO1.REQ.11547822",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "LP-S-01-2026",
@@ -542,11 +955,12 @@
       "fecha_limite": "2027-01-15",
       "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11390908",
       "region": "Boyacá",
-      "categoria": "Entidades Regionales",
+      "categoria": "Suministro de Alimentos",
       "estado": "Abierto",
       "modalidad": "Licitación pública",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11539202"
+      "id_secop": "CO1.REQ.11539202",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "PC-MCHIV-LP-001-2026",
@@ -560,7 +974,8 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11531439"
+      "id_secop": "CO1.REQ.11531439",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "LP-GB-015-2026",
@@ -574,7 +989,8 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11531170"
+      "id_secop": "CO1.REQ.11531170",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "SAMC-SPB-010-2026",
@@ -588,7 +1004,8 @@
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11546143"
+      "id_secop": "CO1.REQ.11546143",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "CHQ-LP-006-2026",
@@ -602,7 +1019,8 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11546018"
+      "id_secop": "CO1.REQ.11546018",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "LP MP 005 2026",
@@ -616,7 +1034,8 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11532949"
+      "id_secop": "CO1.REQ.11532949",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "PN METUN SA MC 008 2026",
@@ -630,7 +1049,8 @@
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
       "etapa": "En aprobación",
-      "id_secop": "CO1.REQ.11520833"
+      "id_secop": "CO1.REQ.11520833",
+      "fuente": "SECOP II"
     },
     {
       "numero_proceso": "002-2026",
@@ -644,7 +1064,143 @@
       "estado": "Abierto",
       "modalidad": "Licitación pública Obra Publica",
       "etapa": "Presentación de observaciones (estado: Publicado)",
-      "id_secop": "CO1.REQ.11546387"
+      "id_secop": "CO1.REQ.11546387",
+      "fuente": "SECOP II"
+    },
+    {
+      "numero_proceso": "MJ-SA-SI-006-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE JERICÓ (Boyacá)",
+      "objeto": "ADQUISICION DE UNA MOTONIVELADORA NUEVA CON RIPPER TRASERO; ENTREGA; REGISTRO; CAPACITACION; MANTENIMIENTO PREVENTIVO INICIAL Y MONITOREO; PARA EL MANTENIMIENTO Y MEJORAMIENTO DE LA RED VIAL DEL MUNICIPIO DE JERICO; BOYACA.",
+      "valor": 1546752064.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-9-512787",
+      "region": "Boyacá",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Subasta",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-9-512787",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "PMT-002-2026",
+      "entidad": "PERSONERÍA MUNICIPAL DE TIBANÁ (Boyacá)",
+      "objeto": "ADQUISICION DOTACION QUE CONSISTE EN VESTIDO Y CALZADO DE LABOR CON DESTINO AL SECRETARIO DE LA PERSONERIA MUNICIPAL DE TIBANA- BOYACA",
+      "valor": 2152200000.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-13-14866030",
+      "region": "Boyacá",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Contratación Mínima Cuantía",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-13-14866030",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "MV-SA-MC-010-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE VENTAQUEMADA (Boyacá)",
+      "objeto": "IMPLEMENTACION DE ACCIONES DE CONSERVACION DE ECOSISTEMAS ESTRATEGICOS Y SISTEMAS SOSTENIBLES EN LA CUENCA DEL RIO GARAGOA EN EL MUNICIPIO DE VENTAQUEMADA; BOYACA.",
+      "valor": 467138012.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-11-14861530",
+      "region": "Boyacá",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Selección Abreviada de Menor Cuantía (Ley 1150 de 2007)",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-11-14861530",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "SAMC-MQ-021-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE QUIPAMA (Boyacá)",
+      "objeto": "MANTENIMIENTO VIAL MEDIANTE LA CONSTRUCCION DE PAVIMENTO RIGIDO EN EL CORREDOR VIAL DENOMINADO OTANCHE CORMAL QUIPAMA CON CODIGO 60BY07 DEL MUNICIPIO DE QUIPAMA; BOYACA",
+      "valor": 489820369.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-11-14857299",
+      "region": "Boyacá",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Selección Abreviada de Menor Cuantía (Ley 1150 de 2007)",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-11-14857299",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "MST-LP-001-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE SUTATENZA (Boyacá)",
+      "objeto": "CONSTRUCCION DE LA BOCATOMA Y DESARENADOR Y OPTIMIZACION DE LA RED DE ADUCCION DEL SISTEMA DEL ACUEDUCTO URBANO DEL MUNICIPIO DE SUTATENZA; BOYACA",
+      "valor": 6764427337.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-21-55821",
+      "region": "Boyacá",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación obra pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-21-55821",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "MZ-LP-001-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE ZETAQUIRÁ (Boyacá)",
+      "objeto": "MEJORAMIENTO Y AMPLIACION DEL ACUEDUCTO ZETA-MUNDO DE LA VEREDA JURACAMBITA DEL MUNCIPIO DE ZETAQUIRA; DEPARTAMENTO DE BOYACA",
+      "valor": 1847773881.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-21-55648",
+      "region": "Boyacá",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación obra pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-21-55648",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "CH-LOP-002-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE CAMPOHERMOSO (Boyacá)",
+      "objeto": "REPOSICION; REHABILITACION Y OPTIMIZACION DEL SISTEMA DE TRATAMIENTO DE AGUAS RESIDUALES DEL CENTRO POBLADO DE VISTA HERMOSA; MUNICIPIO DE CAMPOHERMOSO; DEPARTAMENTO DE BOYACA",
+      "valor": 748166786.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-21-55649",
+      "region": "Boyacá",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Licitación obra pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-21-55649",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "MCH-SAMC-005-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE CHINAVITA (Boyacá)",
+      "objeto": "OPTIMIZACION DE ACUEDUCTOS RURALES MEDIANTE OBRAS DE MANTENIMIENTO Y MEJORAMIENTO EN EL MUNICIPIO DE CHINAVITA; BOYACA",
+      "valor": 488190269.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-11-14840726",
+      "region": "Boyacá",
+      "categoria": "Entidades Regionales",
+      "estado": "Abierto",
+      "modalidad": "Selección Abreviada de Menor Cuantía (Ley 1150 de 2007)",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-11-14840726",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "LP-006-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE CONVENCIÓN (Norte De Santander)",
+      "objeto": "MEJORAMIENTO Y ADECUACION DE LA PLANTA DE TRATAMIENTO DE AGUA POTABLE (PTAP); INCLUYENDO CERRAMIENTO; OBRAS DE OPTIMIZACION DE LA INFRAESTRUCTURA E INSTALACION DE PANELES SOLARES EN EL MUNICIPIO DE CONVENCION; NORTE DE SANTANDER",
+      "valor": 627221919.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-21-55791",
+      "region": "Norte De Santander",
+      "categoria": "Energía Solar Fotovoltaica",
+      "estado": "Abierto",
+      "modalidad": "Licitación obra pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-21-55791",
+      "fuente": "SECOP I"
     },
     {
       "numero_proceso": "26001560 H3 DE 2026",
@@ -658,7 +1214,128 @@
       "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
       "etapa": "Presentación de oferta (estado: Publicado)",
-      "id_secop": "CO1.REQ.11534218"
+      "id_secop": "CO1.REQ.11534218",
+      "fuente": "SECOP II"
+    },
+    {
+      "numero_proceso": "LP-002-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE CICUCO (Bolívar)",
+      "objeto": "CONSTRUCCION DE SISTEMAS DE GENERACION DE ENERGIA SOLAR FOTOVOLTAICA PARA LA ENERGIZACION DE VIVIENDAS EN LAS ZONAS RURALES NO INTERCONECTADAS DEL MUNICIPIO DE CICUCO; BOLIVAR.",
+      "valor": 7011292255.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-21-55823",
+      "region": "Bolívar",
+      "categoria": "Energía Solar Fotovoltaica",
+      "estado": "Abierto",
+      "modalidad": "Licitación obra pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-21-55823",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "LICITACIÓN PÚBLICA No. 004-LICP-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE SOLANO (Caquetá)",
+      "objeto": "OPTIMIZACION DEL SISTEMA DE ACUEDUCTO MEDIANTE LA IMPLEMENTACION DE UN SISTEMA DE GENERACION SOLAR FOTOVOLTAICA PARA FORTALECER LA OPERACION Y EFICIENCIA ENERGETICA DEL SISTEMA DE BOMBEO DE LA PLANTA DE TRATAMIENTO DE AGUA POTABLE DEL CASCO URBANO Y DEL CENTRO POBLADO EL SABALO DEL MUNICIPIO DE SOLANO; CAQUETA",
+      "valor": 1071284769.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-21-55810",
+      "region": "Caquetá",
+      "categoria": "Energía Solar Fotovoltaica",
+      "estado": "Abierto",
+      "modalidad": "Licitación obra pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-21-55810",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "PSMC-054-ALM-CAU-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE ALMAGUER (Cauca)",
+      "objeto": "REALIZAR LA CONSULTORIA PARA LA ELABORACION DEL DOCUMENTO DE LINEAMIENTOS TECNICOS QUE ORIENTEN LA PLANIFICACION DEL ORDENAMIENTO TERRITORIAL HIDRICO MUNICIPAL A MEDIANO Y LARGO PLAZO; CON ENFOQUE PROSPECTIVO Y DE ADAPTACION CLIMATICA",
+      "valor": 49000000.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-13-14863889",
+      "region": "Cauca",
+      "categoria": "Ordenamiento Territorial",
+      "estado": "Abierto",
+      "modalidad": "Contratación Mínima Cuantía",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-13-14863889",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "MT-DC-MC-057-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE TIMBIQUI (Cauca)",
+      "objeto": "CONTRATAR LA CONSULTORIA INTEGRAL PARA LA ESTRUCTURACION; DESARROLLO E IMPLEMENTACION DEL EXPEDIENTE MUNICIPAL Y LA ELABORACION DEL DOCUMENTO DE SEGUIMIENTO Y EVALUACION (DSE) DEL ESQUEMA DE ORDENAMIENTO TERRITORIAL (EOT) DEL MUNICIPIO DE TIMBIQUI; CAUCA; CONFORME A LAS METODOLOGIAS VIGENTES DEL MINISTERIO DE VIVIENDA; CIUDAD Y TERRITORIO (MVCT).",
+      "valor": 47365000.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-13-14849719",
+      "region": "Cauca",
+      "categoria": "Ordenamiento Territorial",
+      "estado": "Abierto",
+      "modalidad": "Contratación Mínima Cuantía",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-13-14849719",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "FOMDETP-PSC-SA-OP-032-2026",
+      "entidad": "FONDO MIXTO PARA LA PROMOCIÓN Y DESARROLLO DE PROYECTOS TERRITORIALES Y DE GESTIÓN SOCIAL DEL PACÍFICO - QUIBDÓ (Chocó)",
+      "objeto": "SELECCIONAR EL CONTRATISTA ENCARGADO DE EJECUTAR EL PROYECTO CONSISTENTE EN LA «AMPLIACION DEL SERVICIO DE ALUMBRADO PUBLICO MEDIANTE KITS SOLARES EN ZONA RURAL Y BARRIOS PERIFERICOS DEL MUNICIPIO DE TADO DEPARTAMENTO DEL CHOCO»; DE CONFORMIDAD CON LAS ESPECIFICACIONES TECNICAS; JURIDICAS Y FINANCIERAS DEL PROYECTO CON CODIGO BPIN N° 2025277870003.",
+      "valor": 640222063.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-11-14857586",
+      "region": "Chocó",
+      "categoria": "Energía Solar Fotovoltaica",
+      "estado": "Abierto",
+      "modalidad": "Selección Abreviada de Menor Cuantía (Ley 1150 de 2007)",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-11-14857586",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "LP-MV-005-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE VALENCIA (Córdoba)",
+      "objeto": "CONSTRUCCION DE SISTEMAS DE ENERGIA SOLAR FOTOVOLTAICA EN INSTITUCIONES EDUCATIVAS MANUELA BELTRAN Y JOSE MARIA CARBONELL DEL MUNICIPIO DE VALENCIA",
+      "valor": 1206559581.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-21-55388",
+      "region": "Córdoba",
+      "categoria": "Energía Solar Fotovoltaica",
+      "estado": "Abierto",
+      "modalidad": "Licitación obra pública",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-21-55388",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "CMA-014-2026",
+      "entidad": "ALCALDÍA MUNICIPIO DE MANAURE (La Guajira)",
+      "objeto": "INTERVENTORIA TECNICA; ADMINISTRATIVA Y FINANCIERA A LA CONSTRUCCION DE SOLUCIONES FOTOVOLTAICAS PARA LA GENERACION DE ENERGIA ELECTRICA EN VIVIENDAS RURALES DEL MUNICIPIO DE MANAURE; LA GUAJIRA.",
+      "valor": 512340322.0,
+      "fecha_limite": null,
+      "link": "https://www.contratos.gov.co/consultas/detalleProceso.do?numConstancia=26-15-14850371",
+      "region": "La Guajira",
+      "categoria": "Energía Solar Fotovoltaica",
+      "estado": "Abierto",
+      "modalidad": "Concurso de Méritos Abierto",
+      "etapa": "Convocado (SECOP I: abierto hasta la adjudicación; ver el cronograma en el link)",
+      "id_secop": "26-15-14850371",
+      "fuente": "SECOP I"
+    },
+    {
+      "numero_proceso": "CMA 002-2026",
+      "entidad": "ALCALDIA MUNICIPAL DE MELGAR",
+      "objeto": "CONTRATAR LA CONSULTORÍA PARA LA ELABORACIÓN DE LOS ESTUDIOS TÉCNICOS Y LA FORMULACIÓN DE LA REVISIÓN Y AJUSTE ESTRUCTURAL DEL PLAN BÁSICO DE ORDENAMIENTO TERRITORIAL PBOT DEL MUNICIPIO DE MELGAR, TOLIMA",
+      "valor": 1474340040.0,
+      "fecha_limite": "2027-01-12",
+      "link": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11376819",
+      "region": "Tolima",
+      "categoria": "Ordenamiento Territorial",
+      "estado": "Abierto",
+      "modalidad": "Concurso de méritos abierto",
+      "etapa": "Presentación de observaciones (estado: Publicado)",
+      "id_secop": "CO1.REQ.11522812",
+      "fuente": "SECOP II"
     }
   ]
 }
